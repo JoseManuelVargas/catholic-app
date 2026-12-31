@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>La Ruta del Credo, muestra</title>
+<meta name="claude:search" content="Muestra interactiva de un juego de catequesis para niños. Se toca un fresco antiguo sin color y cada parte de la creación recupera su color, se mueve y suena mientras se narra. Debajo hay un camino con nueve épocas de la historia de la Iglesia. Libro ilustrado interactivo, cuento táctil, prototipo de juego.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@600&family=Nunito:wght@500;700;800&display=swap">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color-scheme:dark;background:#4a1f1a;color:#fff3dc;font:500 17px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font:600 clamp(32px,5vw,50px)/1.05 "Grenze Gotisch",Georgia,serif;margin:0}
+.w{max-width:1120px;margin:auto;padding:18px 16px}
+header{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;padding-bottom:12px}
+button{font:inherit;font-weight:800;color:inherit;border:0;cursor:pointer;min-height:44px}
+button:focus-visible,.el:focus-visible{outline:4px solid #ffd35c;outline-offset:3px}
+.t{background:#6d3026;border-radius:22px;padding:8px 18px}
+.t+.t{margin-left:6px}
+#stage{position:relative;border-radius:20px;overflow:hidden;background:#2b1512;box-shadow:0 10px 0 #2b1512}
+#stage svg{display:block;width:100%;height:auto;touch-action:manipulation;user-select:none}
+#say{background:#fff3dc;color:#4a1f1a;padding:14px 20px;display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;min-height:78px;font-size:clamp(17px,2.4vw,23px);font-weight:800;line-height:1.3}
+#say p{margin:0;flex:1 1 240px}
+#ops{display:flex;gap:8px;flex-wrap:wrap}
+#ops button{background:#b5392b;color:#fff;border-radius:22px;padding:8px 18px;font-size:17px}
+.el{cursor:pointer;outline:none}
+.el .s{fill:transparent;stroke:#a27a55;stroke-width:2.5;transition:fill .9s,stroke .9s;stroke-linejoin:round;stroke-linecap:round}
+.el.on .s{fill:var(--f);stroke:var(--k,transparent)}
+.el .m{transform-box:fill-box;transform-origin:50% 100%}
+.hop .m{animation:hop .7s}.fly .m{animation:fly 1.6s}.sway .m{animation:sway 1.2s}.spin .m{animation:pop .8s}
+@keyframes hop{30%{transform:translateY(-34px) scale(1,1.08)}60%{transform:none}75%{transform:translateY(-12px)}}
+@keyframes fly{40%{transform:translate(60px,-46px) rotate(-8deg)}70%{transform:translate(-20px,-20px) rotate(6deg)}}
+@keyframes sway{25%{transform:rotate(5deg)}60%{transform:rotate(-4deg)}}
+@keyframes pop{40%{transform:scale(1.14)}}
+#ring{pointer-events:none;fill:none;stroke:#ffd35c;stroke-width:5;transform-box:fill-box;transform-origin:center;animation:ring 1.4s infinite}
+@keyframes ring{0%{transform:scale(.55);opacity:1}100%{transform:scale(1.25);opacity:0}}
+.sec{background:#e8b04a;color:#3d1814;margin-top:34px}
+.sec .w{padding-block:36px 44px}
+.sec p{max-width:66ch;margin:10px 0 0}
+#road{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:22px 2px 18px}
+#road>button{flex:0 0 clamp(210px,24vw,250px);scroll-snap-align:start;text-align:left;background:#fff3dc;color:#3d1814;border-radius:120px 120px 16px 16px;overflow:hidden;padding:0 0 14px;font-weight:500;line-height:1.35;display:flex;flex-direction:column}
+#road svg{width:100%;display:block}
+#road b{display:block;font-size:19px;line-height:1.2;padding:12px 16px 2px}
+#road span{padding:0 16px;font-size:15px}
+#road .bob svg .b{animation:hop .8s}
+#road .b{transform-box:fill-box;transform-origin:50% 100%}
+.nav{display:flex;gap:8px}.nav button{background:#3d1814;color:#fff3dc;border-radius:22px;padding:8px 20px}
+small{display:block;font-size:14px;margin-top:14px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}#ring{opacity:1}}
+</style></head><body>
+<div class="w">
+<header><h1>La Ruta del Credo</h1><div><button class="t" id="voz" aria-pressed="false">Voz: no</button><button class="t" id="otra">Empezar de nuevo</button></div></header>
+<div id="stage">
+<svg viewBox="0 0 960 500" role="group" aria-label="Fresco de la creación en una catacumba de Roma">
+<defs>
+<linearGradient id="wall" x2="0" y2="1"><stop stop-color="#5a3424"/><stop offset="1" stop-color="#2f1913"/></linearGradient>
+<linearGradient id="pl" x2="0" y2="1"><stop stop-color="#d9b98c"/><stop offset="1" stop-color="#c39d6e"/></linearGradient>
+<radialGradient id="gl"><stop stop-color="#fff2a8"/><stop offset="1" stop-color="#ffcf57" stop-opacity="0"/></radialGradient>
+<radialGradient id="lamp"><stop stop-color="#ffc65a" stop-opacity=".55"/><stop offset="1" stop-color="#ffc65a" stop-opacity="0"/></radialGradient>
+<clipPath id="arch"><path d="M150 452V240C150 90 300 34 480 34s330 56 330 206v212z"/></clipPath>
+</defs>
+<rect width="960" height="500" fill="url(#wall)"/>
+<g fill="#1f0f0b"><rect x="14" y="70" width="96" height="44" rx="6"/><rect x="14" y="150" width="96" height="44" rx="6"/><rect x="14" y="230" width="96" height="44" rx="6"/><rect x="850" y="70" width="96" height="44" rx="6"/><rect x="850" y="150" width="96" height="44" rx="6"/><rect x="850" y="230" width="96" height="44" rx="6"/></g>
+<path d="M134 456V240C134 76 290 18 480 18s346 58 346 222v216z" fill="#8c2f23"/><path d="M142 454V240C142 84 296 27 480 27s338 57 338 213v214z" fill="#e2b75f"/>
+<path d="M150 452V240C150 90 300 34 480 34s330 56 330 206v212z" fill="url(#pl)"/>
+<g clip-path="url(#arch)" id="art"></g>
+<path d="M300 60l18 26-8 20M690 120l-22 18 6 26M168 330l24 12" fill="none" stroke="#7a573a" stroke-width="2" opacity=".55"/>
+<rect y="452" width="960" height="48" fill="#24120e"/>
+<circle cx="112" cy="372" r="150" fill="url(#lamp)" pointer-events="none"/>
+<g id="kid"><ellipse cx="82" cy="478" rx="52" ry="9" fill="#150a08"/><path d="M52 474c0-52 6-86 32-86s34 34 34 86z" fill="#2f7f86"/><path d="M84 388c26 0 34 34 34 86H96c0-40 0-66-12-86z" fill="#20626a"/><path d="M66 474h12v8H62zM92 474h14v8H90z" fill="#5c3320"/><circle cx="85" cy="362" r="27" fill="#c98a5c"/><path d="M58 360c0-22 12-32 28-32s27 12 26 28c-16-2-26-8-30-14-4 10-12 16-24 18z" fill="#3a1d14"/><path d="M42 346c12-8 74-10 88 0-6-28-22-36-44-36s-40 8-44 36z" fill="#b5762f"/><circle cx="95" cy="364" r="3.5" fill="#2b1512"/><circle cx="78" cy="365" r="3.5" fill="#2b1512"/><path d="M80 375q7 6 14 0" fill="none" stroke="#2b1512" stroke-width="2.5" stroke-linecap="round"/><path d="M108 412q18 0 22-18" fill="none" stroke="#c98a5c" stroke-width="10" stroke-linecap="round"/><path d="M118 384h28l-6 14h-16z" fill="#d06b36"/><path d="M144 384q-7-12 2-24 10 14-2 24z" fill="#ffe08a"/></g>
+<g id="lucia"><ellipse cx="884" cy="478" rx="48" ry="9" fill="#150a08"/><path d="M844 478c0-66 12-104 40-104s40 38 40 104z" fill="#f0e2c4"/><path d="M884 374c28 0 40 38 40 104h-24c0-50-2-80-16-104z" fill="#cdb78f"/><path d="M850 430h68" stroke="#b5392b" stroke-width="8"/><path d="M856 352c-6 30-6 44-8 60h72c-2-16-2-30-8-60z" fill="#5a2a18"/><circle cx="884" cy="350" r="26" fill="#dba274"/><path d="M856 350c0-24 12-34 28-34s28 10 28 34c-8-8-12-14-16-20-10 10-24 16-40 20z" fill="#5a2a18"/><path d="M857 336q27-16 54 0" stroke="#b5392b" stroke-width="6" fill="none"/><circle cx="875" cy="354" r="3.5" fill="#2b1512"/><circle cx="893" cy="354" r="3.5" fill="#2b1512"/><path d="M877 364q7 6 14 0" fill="none" stroke="#2b1512" stroke-width="2.5" stroke-linecap="round"/></g>
+<circle id="ring" r="44"/>
+</svg>
+<div id="say" aria-live="polite"><p id="txt">Toca donde brilla el círculo.</p><div id="ops"></div></div>
+</div>
+<small>Muestra para probar la idea. El dibujo y los textos son provisionales y todavía no los ha revisado un asesor doctrinal.</small>
+</div>
+<div class="sec"><div class="w">
+<h2>La misma fe en cada época</h2>
+<p>El peregrino avanza por el temario y también por los siglos. En cada época encuentra un arte distinto que cobra vida al tocarlo.</p>
+<div id="road" tabindex="0" aria-label="Nueve épocas"></div>
+<div class="nav"><button id="ant">Anterior</button><button id="sig">Siguiente</button></div>
+</div></div>
+<script>
+{
+const $=i=>document.getElementById(i),p=(d,f,k)=>`<path class="s" d="${d}" style="--f:${f}${k?`;--k:${k}`:''}"/>`,c=(x,y,r,f,k)=>`<circle class="s" cx="${x}" cy="${y}" r="${r}" style="--f:${f}${k?`;--k:${k}`:''}"/>`;
+const tree=(x,y,f)=>p(`M${x-9} ${y}q5-40 2-70h14q-2 34 4 70z`,'#8a5229')+`<g class="m">`+p(`M${x-52} ${y-64}c-14-34 14-52 26-50 6-30 48-30 54 0 24-2 34 34 16 52-26 18-72 18-96-2z`,f,'#2c6a3a')+c(x-22,y-82,6,'#d9442f')+c(x+12,y-98,6,'#d9442f')+c(x+22,y-70,6,'#d9442f')+`</g>`;
+const flower=(x,y,f)=>`<g class="m">`+p(`M${x} ${y}v-20`,'none','#2c6a3a')+[0,72,144,216,288].map(a=>c(x+7*Math.cos(a/57.3),y-24+7*Math.sin(a/57.3),5,f)).join('')+c(x,y-24,4,'#ffd35c')+`</g>`;
+const star=(x,y,r)=>p([...Array(10)].map((_,i)=>{const a=i*Math.PI/5-Math.PI/2,q=i%2?r*.45:r;return(i?'L':'M')+(x+q*Math.cos(a)).toFixed(1)+' '+(y+q*Math.sin(a)).toFixed(1)}).join('')+'z','#ffe58a');
+const bird=(x,y,f)=>`<g class="m">`+p(`M${x} ${y}c12-14 32-14 40 0l12 4-12 5c-10 14-34 12-46-2l-16 2z`,f,'#7c2418')+p(`M${x+12} ${y+2}c-2-20-14-26-26-28 0 16 8 28 22 34z`,'#fff0d0','#7c2418')+c(x+36,y+2,2.5,'#2b1512')+`</g>`;
+const fish=(x,y,f)=>`<g class="m">`+p(`M${x} ${y}c14-18 40-18 54 0l18-13v28l-18-13c-14 18-40 18-54-2z`,f,'#8a3a14')+c(x+13,y-3,3,'#2b1512')+`</g>`;
+const sheep=(x,y)=>`<g class="m">`+p(`M${x+12} ${y-18}v18M${x+26} ${y-18}v18M${x+48} ${y-18}v18M${x+60} ${y-18}v18`,'none','#4a2a1c')+p(`M${x+6} ${y-20}c-12-8-4-26 8-24 4-14 24-14 28-4 12-8 28 2 24 14 12 6 6 22-6 20-14 6-40 6-54-6z`,'#fffaf0','#b9a68a')+p(`M${x+68} ${y-44}c16-6 24 6 20 16-4 12-20 12-24 2z`,'#6b4633')+c(x+80,y-36,2.5,'#fff')+`</g>`;
+const lion=(x,y)=>`<g class="m">`+p(`M${x} ${y-40}c-18 0-22-16-14-24`,'none','#a65a1c')+p(`M${x} ${y}v-44c4-14 60-14 70 0v44h-12v-22h-44v22z`,'#e0983a','#a65a1c')+c(x+76,y-52,27,'#a34a1a')+c(x+77,y-51,17,'#efb055')+c(x+71,y-54,2.5,'#2b1512')+c(x+84,y-54,2.5,'#2b1512')+p(`M${x+74} ${y-46}h7l-3.500 4z`,'#5a2414')+`</g>`;
+const pers=(x,y,h,sk)=>`<g class="m">`+(h==2?p(`M${x-19} ${y-82}c-4 40-8 50-8 66h54c0-16-4-26-8-66z`,'#5a2a18'):'')+p(`M${x-24} ${y}c0-40 2-58 24-58s24 18 24 58z`,sk)+c(x,y-78,19,sk)+p(`M${x-20} ${y-78}c-2-24 14-28 20-28s23 4 20 28c-8-4-10-10-12-14-8 8-18 12-28 14z`,h==2?'#5a2a18':'#3a1d14')+c(x-6,y-76,2.5,'#2b1512')+c(x+7,y-76,2.5,'#2b1512')+(h==1?p(`M${x-18} ${y-74}c0 24 10 28 18 28s18-4 18-28c-4 10-10 6-18 6s-14 4-18-6z`,'#3a1d14'):'')+p(`M${x-5} ${y-66}q5 5 10 0`,'none','#2b1512')+`</g>`;
+const bush=(x,y,r)=>p(`M${x-r} ${y}c-12-24 8-36 18-32 6-18 34-18 38 0 16-6 30 12 ${r-24} 32z`,'#4f9a47','#2c6a3a');
+const E=[
+{h:[480,150],a:'spin',n:'la luz',t:'Dios creó la luz, y la luz era buena.',f:523,s:`<g class="m"><circle class="s" cx="480" cy="150" r="118" style="--f:url(#gl)"/></g>`},
+{h:[300,352],a:'sway',n:'el cielo y el mar',t:'Dios separó las aguas y extendió el cielo.',f:392,s:p('M150 350V30h660v320z','#7cc4d8')+p('M150 330c40-14 70 12 110 0s70-12 110 0 60 10 100 2v124H150z','#2f86a6','#d9f2f2')+p('M190 372q20-10 40 0t40 0M320 356q18-9 36 0t36 0M210 420q20-10 40 0t40 0','none','#d9f2f2')},
+{h:[700,280],a:'sway',n:'las plantas',t:'Hizo brotar la hierba, las flores y los árboles.',f:440,s:p('M440 332c80-42 180-50 370-34v160H420c30-40 60-70 20-126z','#7fb552','#4b8538')+tree(706,346,'#5ba24c')+tree(560,340,'#3f8f58')+flower(486,392,'#f7f0ff')+flower(780,404,'#f08a5d')+flower(640,442,'#f7f0ff')},
+{h:[250,140],a:'spin',n:'el sol, la luna y las estrellas',t:'Encendió el sol, la luna y las estrellas.',f:587,s:`<g class="m">`+[...Array(12)].map((_,i)=>{const a=i*30/57.3;return p(`M${250+48*Math.cos(a-.12)} ${150+48*Math.sin(a-.12)}L${250+72*Math.cos(a)} ${150+72*Math.sin(a)}L${250+48*Math.cos(a+.12)} ${150+48*Math.sin(a+.12)}z`,'#f08a2c')}).join('')+c(250,150,42,'#ffc93c','#f08a2c')+`</g><g class="m">`+p('M716 96a36 36 0 1 0 26 58 30 30 0 1 1-26-58z','#fff6d8')+star(640,104,12)+star(762,206,10)+star(600,70,8)+star(676,176,8)+`</g>`},
+{h:[262,396],a:'fly',n:'los peces y las aves',t:'Llenó el mar de peces y el cielo de aves.',f:659,s:fish(220,392,'#f2913d')+fish(330,428,'#e9c23f')+bird(352,218,'#d9442f')+bird(430,120,'#e8733a')},
+{h:[540,406],a:'hop',n:'los animales',t:'Creó a los animales de la tierra.',f:494,s:sheep(510,430)+lion(680,436)},
+{h:[624,330],a:'hop',n:'el hombre y la mujer',t:'Y creó al hombre y a la mujer a su imagen.',f:784,s:pers(602,384,1,'#c98a5c')+pers(652,384,2,'#dba274')+p('M560 400c-14-22-2-44 14-46-2-20 14-30 26-26 10-8 24-6 28 2 10-8 26-6 30 2 16-2 26 12 22 24 16 6 22 28 10 44z','#4f9a47','#2c6a3a')+flower(590,392,'#f7f0ff')+flower(668,390,'#f08a5d')}];
+let k=0,voz=false,ac;
+$('art').innerHTML=[1,0,2,3,4,5,6].map(i=>`<g class="el" data-i="${i}" role="button" tabindex="0" aria-label="${E[i].n}">${E[i].s}</g>`).join('');
+const els=[...document.querySelectorAll('.el')],get=i=>els.find(e=>e.dataset.i==i);
+const ton=(f,n=3)=>{try{ac=ac||new AudioContext();ac.resume();for(let i=0;i<n;i++){const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+i*.11;o.type='triangle';o.frequency.value=f*[1,1.25,1.5,2][i];g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.16,t+.02);g.gain.exponentialRampToValueAtTime(.001,t+.6);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+.65)}}catch(e){}};
+const di=t=>{$('txt').textContent=t;if(voz)try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='es-CO';u.rate=.9;speechSynthesis.speak(u)}catch(e){}};
+const mueve=(e,a)=>{e.classList.remove(a);void e.getBoundingClientRect();e.classList.add(a);setTimeout(()=>e.classList.remove(a),1700)};
+const anillo=()=>{const h=E[k]&&E[k].h,r=$('ring');r.style.display=h?'':'none';if(h){r.setAttribute('cx',h[0]);r.setAttribute('cy',h[1])}};
+const preg=()=>{di('¿Con qué hizo Dios el mundo?');$('ops').innerHTML=['Con madera y piedras','De la nada','Con cosas que encontró'].map((o,i)=>`<button data-o="${i}">${o}</button>`).join('')};
+const toca=e=>{const i=+e.dataset.i;
+ if(i<k){mueve(e,E[i].a);ton(E[i].f,1);return}
+ const g=get(k);g.classList.add('on');mueve(g,E[k].a);ton(E[k].f);di(E[k].t);k++;anillo();
+ if(k==7)$('ops').innerHTML='<button data-o="f">Seguir</button>'};
+/* antes de que haya color, cualquier toque cerca del anillo sirve: el relato nunca se bloquea ni se desordena */
+$('art').addEventListener('click',v=>{const e=v.target.closest('.el');if(!e)return;const h=E[k]&&E[k].h;if(h){const s=$('art').ownerSVGElement,q=new DOMPoint(v.clientX,v.clientY).matrixTransform(s.getScreenCTM().inverse());if(v.clientX&&Math.hypot(q.x-h[0],q.y-h[1])<70)return toca(get(k))}if(+e.dataset.i<=k)toca(e)});
+$('art').addEventListener('keydown',v=>{if(v.key=='Enter'||v.key==' '){const e=v.target.closest('.el');v.preventDefault();if(e&&+e.dataset.i<=k)toca(e)}});
+$('ops').addEventListener('click',v=>{const o=v.target.dataset.o;if(o==null)return;
+ if(o=='f')return preg();
+ if(o=='1'){$('ops').innerHTML='';di('¡Así es! Solo Dios crea de la nada. Toca el fresco: ya tiene vida.');ton(523,4);els.forEach((e,i)=>setTimeout(()=>mueve(e,E[e.dataset.i].a),i*160))}
+ else{v.target.remove();ton(220,1);di('Piensa otra vez: antes de crear, ¿había alguna cosa además de Dios?')}});
+$('otra').onclick=()=>{k=0;els.forEach(e=>e.classList.remove('on'));$('ops').innerHTML='';di('Toca donde brilla el círculo.');anillo()};
+$('voz').onclick=()=>{voz=!voz;$('voz').textContent='Voz: '+(voz?'sí':'no');$('voz').setAttribute('aria-pressed',voz);if(voz)di($('txt').textContent);else try{speechSynthesis.cancel()}catch(e){}};
+anillo();
+const R=(x,y,w,h,f)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}"/>`,P=(d,f,s='')=>`<path d="${d}" fill="${f}" ${s}/>`,O=(x,y,r,f)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"/>`,X=(x,y,f,s=1)=>P(`M${x-2*s} ${y}v${-20*s}h${4*s}v${20*s}zM${x-7*s} ${y-15*s}h${14*s}v${4*s}h${-14*s}z`,f);
+const V=[
+['Las catacumbas','Siglos I a III','Creo en Dios','Frescos que recuperan el color','#5a3424',P('M50 190V110q50-70 100 0v80z','#d9b98c')+`<g class="b">`+P('M72 140c14-18 40-18 54 0l16-12v26l-16-12c-14 18-40 18-54-2z','#c8452f')+`</g>`+R(10,70,26,14,'#24120e')+R(10,110,26,14,'#24120e')+R(164,70,26,14,'#24120e')+R(164,110,26,14,'#24120e')],
+['Nicea y Jerusalén','Siglo IV','Creo en Jesucristo','Mosaicos que se arman pieza a pieza','#1f6f8b',R(30,110,140,80,'#f0dca8')+P('M60 110a40 40 0 0 1 80 0z','#e0a92e')+X(100,72,'#fff3dc')+[45,75,105,135].map(x=>P(`M${x} 190v-38a9 9 0 0 1 18 0v38z`,'#1b4d63')).join('')+`<g class="b">`+[0,1,2,3,4,5,6].map(i=>R(50+i*15,122,11,11,['#c8452f','#1f8a8a','#e0a92e'][i%3])).join('')+`</g>`],
+['La Roma de San Gregorio','Siglo VI','El Espíritu Santo y la Iglesia','Iconos y cantos','#8c2f23',R(40,90,90,100,'#e9c98f')+P('M32 92l53-36 53 36z','#b8643a')+R(138,50,28,140,'#f3ddb0')+P('M134 52l18-22 18 22z','#b8643a')+[66,90,114,138].map(y=>P(`M146 ${y+14}v-10a6 6 0 0 1 12 0v10z`,'#5a2418')).join('')+P('M72 190v-34a13 13 0 0 1 26 0v34z','#5a2418')+`<g class="b">`+X(85,60,'#ffe08a',1)+`</g>`],
+['El monasterio','Siglos VIII a XI','Hablar con Dios','Manuscritos con letras que florecen','#3b6b4a',`<g class="b">`+P('M30 80q36-16 70 4v96q-34-20-70-4z','#fff3dc')+P('M170 80q-36-16-70 4v96q34-20 70-4z','#f1dfb8')+`</g>`+R(42,92,24,28,'#b5392b')+P('M48 116l6-20 6 20z','#ffd35c')+[98,108,118,134,146].map(y=>R(y>120?44:72,y,y>120?44:18,3,'#8a6b4a')).join('')+[100,112,124,136,148].map(y=>R(112,y,44,3,'#8a6b4a')).join('')],
+['Santo Domingo','Siglo XIII','El Santo Rosario','Un rosal: cada flor abre un misterio','#a8324a',P('M100 190q-10-60 0-110','none','stroke="#234f2e" stroke-width="7"')+P('M98 150q-34-4-44-26 34-4 44 26zM102 130q34-4 44-28-34-2-44 28z','#3f8f58')+`<g class="b">`+[[100,70,20],[56,104,14],[146,84,14]].map(([x,y,r])=>O(x,y,r,'#ffd9d2')+O(x,y,r*.66,'#ff9c8f')+O(x,y,r*.32,'#c8303a')).join('')+`</g>`],
+['La catedral y la universidad','Siglo XIII','Los mandamientos','Vitrales que se encienden','#33407a',R(40,80,34,110,'#cdbf9f')+R(126,80,34,110,'#b8a988')+P('M40 80l17-40 17 40zM126 80l17-40 17 40z','#7c6f58')+R(74,100,52,90,'#ddd0b0')+P('M72 102l28-28 28 28z','#7c6f58')+`<g class="b">`+O(100,124,18,'#1b2350')+[0,60,120,180,240,300].map((a,i)=>O(100+10*Math.cos(a/57.3),124+10*Math.sin(a/57.3),5.5,['#e23c3c','#ffd35c','#3fb0d8'][i%3])).join('')+O(100,124,4,'#fff')+`</g>`+P('M88 190v-26a12 12 0 0 1 24 0v26z','#4a2a1c')],
+['Cartagena de Indias','Siglo XVII','La gracia y el Bautismo','Tallas y pintura colonial','#1c8a94',P('M0 156q25-12 50 0t50 0 50 0 50 0v44H0z','#0f5f73')+`<g class="b">`+P('M42 146h116l-16 32H60z','#8a4a24')+R(98,50,5,98,'#5a2d16')+P('M104 58q42 20 36 66h-36zM96 66q-34 18-34 58h34z','#fff3dc')+X(120,110,'#c8452f',1.2)+`</g>`],
+['El pueblo de Ars','Siglo XIX','La Confesión','Grabados que se iluminan','#6a5a8c',P('M0 160q60-30 110-10t90-6v56H0z','#8fae5a')+R(60,110,70,60,'#f3e6cc')+P('M54 112l41-28 41 28z','#7a4a3a')+R(126,70,26,100,'#e6d5b4')+P('M122 72l17-30 17 30z','#7a4a3a')+`<g class="b">`+P('M132 104q7-18 14 0z','#e0a92e')+`</g>`+P('M86 170v-26a9 9 0 0 1 18 0v26z','#5a2d16')],
+['La Roma de San Pío X','1910','La Primera Comunión','Estampas que se abren','#c8862a',P('M70 190h60l-10-12h-14v-26h-12v26H80z','#fff3dc')+P('M62 98h76q-2 54-38 54t-38-54z','#ffe9b0')+P('M100 98h38q-2 54-38 54z','#e6bf62')+`<g class="b">`+O(100,68,25,'#fffaf0')+X(100,82,'#c8862a',1.3)+`</g>`]];
+$('road').innerHTML=V.map(v=>`<button><svg viewBox="0 0 200 190" aria-hidden="true"><rect width="200" height="190" fill="${v[4]}"/>${v[5]}</svg><b>${v[0]}</b><span>${v[1]}</span><span style="font-weight:800;padding-top:8px">${v[2]}</span><span>${v[3]}</span></button>`).join('');
+[...$('road').children].forEach((b,i)=>b.onclick=()=>{mueve(b,'bob');ton([262,294,330,349,392,440,494,523,587][i])});
+const go=d=>$('road').scrollBy({left:d*$('road').firstChild.offsetWidth*1.06,behavior:'smooth'});
+$('ant').onclick=()=>go(-1);$('sig').onclick=()=>go(1);
+}
+</script></body></html>
