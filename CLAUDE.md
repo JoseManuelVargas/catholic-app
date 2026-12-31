@@ -4,9 +4,9 @@ Juego católico para Android: catequesis interactiva para edades de 7 a 18 años
 
 ## Estado
 
-- Etapas 0 a 3 aprobadas. Etapa en curso: 4, personajes, guion y multimedia.
+- Etapas 0 a 3 aprobadas. Etapa en curso: 4. Los personajes están aprobados; la dirección valida la emulación de `muestras/emulacion/` antes de pasar a la 5 (D50).
 - Las fichas doctrinales y los guiones esperan al revisor doctrinal (`PENDIENTE`).
-- **Fase de planeación: no escribir código del juego** hasta que la dirección del proyecto apruebe la etapa 6. Hasta entonces no hay comandos de compilación ni pruebas.
+- **Fase de planeación: no escribir código del juego** hasta que la dirección del proyecto apruebe la etapa 6. Hasta entonces no hay comandos de compilación ni pruebas. `muestras/` es material para validar el diseño, no el juego.
 
 El avance y las condiciones de cierre están en `docs/plan.md`.
 
@@ -22,6 +22,7 @@ El índice completo es `docs/README.md`. Leer solo lo que pide la tarea:
 | Contenido de fe | `docs/01-doctrina/fuentes.md`, `docs/01-doctrina/temario.md` y la ficha de la lección |
 | Lección o actividad | `docs/02-pedagogia/estructura-leccion.md`, `docs/02-pedagogia/reglas.md`, `docs/02-pedagogia/matriz-aprendizaje.md` |
 | Pantalla, escena o mecánica | `docs/03-juego/concepto.md`, `escenas-vivas.md`, `epocas.md`, `recorrido.md`, `mecanicas.md` y `pantallas.md`, en la misma carpeta |
+| Emulación jugable | `docs/03-juego/emulacion.md` |
 | Patrón de una lección completa | `docs/03-juego/leccion-modelo.md` |
 | Dibujar, describir o generar imágenes | `docs/04-arte/guia-visual.md`, `personajes.md`, `catalogo/README.md`, `generacion-imagenes.md` y `recursos.md`, en la misma carpeta |
 | Textos y voces de una lección | `docs/04-arte/guiones/README.md`, el guion de la lección, `docs/04-arte/voces.md` y `docs/04-arte/referencias-tono.md` |

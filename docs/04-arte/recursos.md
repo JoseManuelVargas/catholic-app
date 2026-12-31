@@ -70,6 +70,8 @@ Ningún archivo entra en la aplicación sin su fila completa. Se aceptan obras p
 | Archivo | Autor o herramienta | Origen | Licencia | Fecha | Instrucción de generación | Revisado por |
 | --- | --- | --- | --- | --- | --- | --- |
 | Letra Andika | SIL | Página oficial | OFL | Por descargar | | |
+| `muestras/emulacion/` (dibujos y textos) | Claude | Este proyecto | CC BY-NC-SA 4.0 | 2026-12-31 | | Pendiente |
+| `muestras/emulacion/andika-*.woff2` | SIL International | @fontsource/andika 6.0.2 | OFL 1.1, en `LICENCIA-ANDIKA.txt` | 2026-12-31 | | Pendiente |
 | `muestras/escena-viva.html` | Claude | Este proyecto | CC BY-NC-SA 4.0 | 2026-12-31 | | Dirección, solo la idea |
 
 Las imágenes hechas solo con inteligencia artificial no tienen protección de derecho de autor en Colombia, según la autoridad nacional. Ver `docs/04-arte/generacion-imagenes.md`.

@@ -1,6 +1,6 @@
 ---
 etapa: 4
-estado: borrador
+estado: aprobado
 fecha: 2026-12-31
 depende_de: [docs/04-arte/guia-visual.md, docs/03-juego/concepto.md]
 ---

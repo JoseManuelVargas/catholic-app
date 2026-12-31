@@ -54,11 +54,13 @@ Estados: **confirmada** (la aprobó la dirección del proyecto), **propuesta** (
 | D42 | Jesús se dibuja con sus rasgos tradicionales, aunque la escena imite un fresco antiguo | Propuesta | Un niño debe reconocerlo; el arte más antiguo lo mostraba joven y sin barba |
 | D43 | Letra Andika en todo el juego | Propuesta; se comprueba en la etapa 5 | Hecha para quien empieza a leer y con licencia abierta |
 | D44 | Los personajes del juego son santos y figuras católicas reales, no inventadas | Confirmada, 2026-12-31 | Motiva a los niños a amar a los santos y a querer ser santos |
-| D45 | Guía: San Juan Bosco, con Grigio, su perro; compañero: Santo Domingo Savio | Propuesta | Santo educador de niños, un niño santo, y un perro que él mismo describió |
+| D45 | Guía: San Juan Bosco, con Grigio, su perro; compañero: Santo Domingo Savio | Confirmada, 2026-12-31 | Santo educador de niños, un niño santo, y un perro que él mismo describió |
 | D46 | Las imágenes tienen aspecto 3D, muy atractivo, católico y tradicional | Confirmada, 2026-12-31 | Pedido de la dirección del proyecto |
 | D47 | El estilo 3D se inspira en la talla policromada de las iglesias y los pesebres | Propuesta | Es 3D, es tradición católica y distingue al juego de otros |
 | D48 | Las frases de los santos son adaptaciones apoyadas en una fuente, nunca citas inventadas. Jesús, la Virgen y los ángeles no hablan con palabras inventadas | Propuesta | Permite que los santos sean cercanos sin atribuirles lo que no dijeron |
 | D49 | Las imágenes se generan con FLUX, GPT Image o Qwen; Gemini queda fuera del arte final mientras no se aclaren sus condiciones | Propuesta | Las condiciones de Gemini prohíben usar el servicio en aplicaciones para menores de 18 |
+| D50 | Antes de la etapa 5 se valida una emulación jugable en HTML, con dibujos sencillos | Confirmada, 2026-12-31 | Comprobar el recorrido completo antes de seguir. Ver `docs/03-juego/emulacion.md` |
+| D51 | Las imágenes se generan en un servicio en línea, no en el computador de la dirección | Propuesta | Ese equipo tiene gráficos integrados, insuficientes para estos modelos |
 
 ## Pendientes
 
@@ -72,6 +74,6 @@ Estados: **confirmada** (la aprobó la dirección del proyecto), **propuesta** (
 | P06 | Tecnología | Claude propone, la dirección aprueba | Etapa 6 |
 | P07 | Resuelto en D37 | | |
 | P08 | Si las imágenes generadas se retocan a mano, y quién lo hace | Dirección, con propuesta de Claude | Antes de la etapa 7 |
-| P11 | Herramienta y presupuesto para generar imágenes, y si hay un computador con tarjeta gráfica | Dirección | Antes de la prueba de estilo |
+| P11 | Herramienta y presupuesto para generar imágenes en línea. El computador disponible tiene gráficos integrados (D51) | Dirección | Antes de la prueba de estilo |
 | P09 | Elegir la voz después de oír muestras | Dirección | Etapa 5 |
 | P10 | Resuelto: ver `docs/04-arte/referencias-tono.md` | | |

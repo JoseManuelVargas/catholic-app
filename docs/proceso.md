@@ -71,6 +71,10 @@ La dirección propuso seis etapas: doctrina, pedagogía, estructura del juego, p
 - **Hallazgo:** las condiciones de Gemini prohíben usarlo en aplicaciones dirigidas a menores de 18 años, así que no se propone para el arte final (D49).
 - **Transcripción terminada:** 131 videos, en el computador de la dirección, con `herramientas/transcribir.py`. Los textos no están en el repositorio.
 - **Ajuste de tono:** con fragmentos de los dos cursos de Comunión se cambiaron cinco puntos de los guiones de M01. El detalle, y lo que se decidió no tomar, está en `docs/04-arte/referencias-tono.md`.
+- **Aprobación:** la dirección aprobó los personajes (D45).
+- **Pedido:** una pequeña emulación del juego en HTML, con gráficos simples, para estar seguros antes de la etapa siguiente (D50).
+- **Resultado:** `muestras/emulacion/` permite jugar las seis lecciones de M01, con mapa, álbum, rincón de oración y zona de padres. Falta la validación de la dirección. Lo comprobado y lo provisional está en `docs/03-juego/emulacion.md`.
+- **Imágenes:** el computador de la dirección tiene gráficos integrados, así que se propone generarlas en línea (D51).
 
 ## Riesgos abiertos
 

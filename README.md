@@ -8,7 +8,8 @@ Juego católico para Android que educa a los niños en la fe con una catequesis 
 - [Plan por etapas](docs/plan.md): qué se entrega en cada etapa y qué falta.
 - [Decisiones](docs/decisiones.md) y [proceso](docs/proceso.md): qué se decidió, cuándo y por qué.
 - [CLAUDE.md](CLAUDE.md): instrucciones para trabajar con Claude Code.
-- `muestras/escena-viva.html`: muestra interactiva. Se descarga y se abre en un navegador.
+- `muestras/emulacion/`: emulación jugable del primer módulo. Se descarga la carpeta y se abre `index.html` en un navegador. [Qué incluye](docs/03-juego/emulacion.md).
+- `muestras/escena-viva.html`: primera muestra de una escena.
 
 ## Licencias
 

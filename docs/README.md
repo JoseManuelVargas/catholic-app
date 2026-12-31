@@ -47,6 +47,7 @@ Las rutas dentro de los documentos parten de la raíz del repositorio.
 | [mecanicas.md](03-juego/mecanicas.md) | Las nueve actividades y su uso en M01 |
 | [pantallas.md](03-juego/pantallas.md) | Pantallas, navegación y zona de padres |
 | [leccion-modelo.md](03-juego/leccion-modelo.md) | M01-L01 de principio a fin |
+| [emulacion.md](03-juego/emulacion.md) | M01 jugable en un navegador: qué incluye y qué validar |
 
 ## Etapa 4. Personajes, guion y multimedia
 

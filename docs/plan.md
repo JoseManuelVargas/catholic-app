@@ -14,7 +14,7 @@ Cada etapa se cierra cuando la dirección del proyecto aprueba su documentación
 | 1. Doctrina y fuentes | Qué se enseña, en qué orden y con qué respaldo | Cada afirmación tiene su cita y el revisor conoce el temario | Temario aprobado; fichas en espera del revisor |
 | 2. Pedagogía | Cómo aprende el niño y cómo se comprueba | Cada objetivo tiene una acción de juego y una evidencia | Aprobada |
 | 3. Diseño del juego | Tipo de juego, recorrido, reglas y pantallas | Una lección se puede contar de principio a fin | Aprobada |
-| 4. Personajes, guion y multimedia | Quién aparece, cómo se ve, qué dice y cómo suena | La primera lección tiene guion completo y lista de recursos | En curso |
+| 4. Personajes, guion y multimedia | Quién aparece, cómo se ve, qué dice y cómo suena | La primera lección tiene guion completo y lista de recursos | Personajes aprobados; en validación con la emulación. Los guiones esperan al revisor |
 | 5. Prototipo y validación | Si los niños entienden, disfrutan y aprenden | Se probó con niños y se corrigieron las etapas 2 a 4 | Por empezar |
 | 6. Arquitectura | Tecnología, datos, estructura y pruebas | Claude Code puede empezar la primera tarea sin preguntar | Por empezar |
 | 7. Codificación | El juego, por entregas | Cada entrega funciona en un teléfono real | Por empezar |
@@ -33,6 +33,7 @@ Cada etapa se cierra cuando la dirección del proyecto aprueba su documentación
 - `docs/04-arte/voces.md`: generación de voz y licencias.
 - `docs/04-arte/recursos.md`: imágenes, animaciones, música y sonidos, con autor y licencia.
 - `docs/04-arte/accesibilidad.md`: voz, contraste, tamaños y subtítulos.
+- `docs/03-juego/emulacion.md` y `muestras/emulacion/`: M01 jugable en un navegador, para validarlo antes de la etapa 5 (D50).
 
 ### Etapa 5. Prototipo y validación
 
