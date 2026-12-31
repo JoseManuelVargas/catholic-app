@@ -164,6 +164,7 @@ details>div{padding:4px 0 14px}
 #capa{position:fixed;inset:0;background:rgba(28,15,8,.72);display:grid;place-items:center;padding:16px;z-index:8;overflow:auto}
 #capa>div{background:var(--cal);border:5px solid var(--ocre);border-radius:22px;padding:20px;width:min(100%,460px);display:flex;flex-direction:column;gap:14px;text-align:center}
 #capa h2{color:var(--almagra);font-size:28px;line-height:1.1}
+.ir{display:grid;grid-template-columns:1fr 1fr;gap:10px}.ir button{line-height:1.15}
 /* oración: quieta */
 .quieto #panel{background:#F3E3C0}
 .rez{font-weight:700}

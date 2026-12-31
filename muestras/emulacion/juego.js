@@ -4,6 +4,14 @@ const $ = (s, d = document) => d.querySelector(s), $$ = (s, d = document) => [..
 const app = $('#app'), capa = $('#capa');
 const GUIA = 'San Juan Bosco';
 const MOMENTOS = ['Repaso', 'Relato', 'Descubrimiento', 'Práctica', 'Memoria', 'Vida', 'Oración', 'Cierre'];
+const NOMBRE = {
+  'M01-L01-A01': 'El nombre escondido', 'M01-L01-A02': 'Trazar la señal de la cruz', 'M01-L01-A03': 'A quién nombramos',
+  'M01-L02-A01': 'El mapa en pedazos', 'M01-L02-A02': 'Las doce piedras', 'M01-L02-A03': 'De quién habla cada frase',
+  'M01-L03-A01': 'Hecho o creado', 'M01-L03-A02': 'Para qué me creó Dios', 'M01-L03-A03': 'Dios cuida de todos',
+  'M01-L04-A01': 'Verdad o corregir', 'M01-L04-A02': 'Completar el Gloria', 'M01-L04-A03': 'Buscar en el Jordán',
+  'M01-L05-A01': 'Ángel, niño y perro', 'M01-L05-A02': 'El camino de Tobías', 'M01-L05-A03': 'La prueba de los ángeles',
+  'M01-L06-A01': 'Encender la lámpara', 'M01-L06-A02': 'Ordenar la historia', 'M01-L06-A03': 'La estrella de la promesa'
+};
 const LUGAR = ['La casa de Antioquía', 'Entrada de la catacumba', 'Primera sala', 'Sala del agua', 'Galería larga', 'Última sala'];
 const NUM = ['Una', 'Dos', 'Tres', 'Cuatro', 'Cinco', 'Seis', 'Siete', 'Ocho', 'Nueve', 'Diez', 'Once', 'Doce'];
 const SVGI = {
@@ -13,7 +21,7 @@ const SVGI = {
 };
 const esc = t => String(t).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
 const mezcla = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
-const pausa = ms => new Promise(r => setTimeout(r, ms));
+const pausa = ms => { const t = turno; return new Promise(ok => setTimeout(() => t == turno && ok(), ms)); };
 const hoy = () => { const d = new Date(); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); };
 
 // ---------- Estado ----------
@@ -348,8 +356,8 @@ const M = [
     function libre(ev) { const z = punto(ev); let m = -1, dm = 1e9; E.forEach((d, k) => { const q = Math.hypot(z.x - d.x, z.y - d.y); if (q < dm) { dm = q; m = k; } }); if (dm < 130) { mueve(m); SON[E[m].mov](); decir('Narra', L.toques[m][1]); } }
   },
 
-  (L, i) => actividades(L, i, 'd'),
-  (L, i) => actividades(L, i, 'p'),
+  (L, i, sub) => actividades(L, i, 'd', sub),
+  (L, i, sub) => actividades(L, i, 'p', sub),
 
   async function memoria(L, i) {
     escena(escenaSVG(i, true)); centra(480, 0);
@@ -405,9 +413,11 @@ const M = [
   }
 ];
 
-async function actividades(L, i, cual) {
+async function actividades(L, i, cual, sub = 0) {
   escena(escenaSVG(i, true)); centra(480, 0);
-  for (const a of L.acts.filter(x => x.m == cual)) {
+  for (const [n, a] of L.acts.filter(x => x.m == cual).entries()) {
+    if (n < sub) continue;
+    S.sub = n;
     const m = a.mec;
     if (!m.previo && m.k != 'buscar') panel(GUIA, a.instr);
     let err = await JUEGOS[m.k](a, m, i);
@@ -419,18 +429,32 @@ async function actividades(L, i, cual) {
   }
 }
 
+// ---------- Saltos para evaluar ----------
+// Un paso es un momento de la lección o una de sus actividades: [momento, actividad, nombre]
+const pasos = L => MOMENTOS.flatMap((m, k) => k == 2 || k == 3 ? L.acts.filter(a => a.m == 'dp'[k - 2]).map((a, n) => [k, n, NOMBRE[`${L.id}-${a.id}`]]) : [[k, 0, m]]);
+function salta(i) { // no guarda ningún resultado de lo que se salta
+  const ps = pasos(LECCIONES[i]), sig = ps[ps.findIndex(z => z[0] == S.mom && z[1] == S.sub) + 1];
+  if (sig) leccion(i, sig[0], sig[1]); else { termina(i); mapa(1, 1); }
+}
+function lista(i = 0) {
+  calla();
+  dialogo(`<h2>Ir a una actividad</h2><select id="li" aria-label="Lección">${LECCIONES.map((l, k) => `<option value="${k}" ${k == i ? 'selected' : ''}>${k + 1}. ${LUGAR[k]}</option>`).join('')}</select><div class="ir">${pasos(LECCIONES[i]).map(z => `<button class="pi2" data-m="${z[0]}" data-n="${z[1]}" ${S.donde[0] == 'leccion' && S.donde[1] == i && z[0] == S.mom && z[1] == S.sub ? 'aria-pressed="true"' : ''}>${z[2]}</button>`).join('')}</div><button class="b" id="d1">Cerrar</button>`);
+  $('#li').onchange = ev => lista(+ev.target.value); $('#d1').onclick = cierra;
+  $$('.ir button').forEach(b => b.onclick = () => leccion(i, +b.dataset.m, +b.dataset.n));
+}
+
 // ---------- S06 Lección ----------
-async function leccion(i, desde) {
+async function leccion(i, desde, sub = 0) {
   const t = nuevoTurno(), L = LECCIONES[i], p = P();
   let k = desde ?? (p.hechas[L.id] ? 0 : p.pos[L.id] || 0);
-  S.donde = ['leccion', i]; S.mom = k;
-  app.innerHTML = barra(`<div class="dots" role="img"></div>`, ['pausa', 'Pausa'], S.rev ? '<button id="salta">Saltar</button>' : '') + `<div id="lec"><div id="stage"></div><div id="panel"></div></div>`;
+  S.donde = ['leccion', i]; S.mom = k; S.sub = sub;
+  app.innerHTML = barra(`<div class="dots" role="img"></div>`, ['pausa', 'Pausa'], '<button id="salta">Saltar</button>') + `<div id="lec"><div id="stage"></div><div id="panel"></div></div>`;
   $('#izq').onclick = () => pausar(i);
-  if (S.rev) $('#salta').onclick = () => { if (S.mom < 7) leccion(i, S.mom + 1); else { termina(i); mapa(i); } };
+  $('#salta').onclick = () => salta(i);
   for (; k < 8; k++) {
-    S.mom = k; quitaTablero();
+    S.mom = k; S.sub = sub; quitaTablero();
     $('.dots').innerHTML = MOMENTOS.map((_, z) => `<i class="${z < k ? 'h' : z == k ? 'a' : ''}"></i>`).join(''); $('.dots').setAttribute('aria-label', `Momento ${k + 1} de 8: ${MOMENTOS[k]}`);
-    await M[k](L, i);
+    await M[k](L, i, sub); sub = 0;
     if (t != turno) return;
     p.pos[L.id] = k + 1; guarda();
   }
@@ -439,9 +463,9 @@ async function leccion(i, desde) {
 function termina(i) { const p = P(), id = LECCIONES[i].id; if (!p.hechas[id]) { if (p.dia.f != hoy()) p.dia = { f: hoy(), n: 0 }; p.dia.n++; } p.hechas[id] = 1; delete p.pos[id]; guarda(); }
 function pausar(i) {
   calla();
-  dialogo(`<h2>Pausa</h2><button class="b" id="d1">Seguir</button><button class="b s" id="d2">Repetir este momento</button>${S.rev ? `<label style="font-size:17px">Ir a otro momento <select id="d4">${MOMENTOS.map((m, k) => `<option value="${k}" ${k == S.mom ? 'selected' : ''}>${m}</option>`).join('')}</select></label>` : ''}<button class="b s" id="d3">Volver al mapa</button>`);
+  dialogo(`<h2>Pausa</h2><button class="b" id="d1">Seguir</button><button class="b s" id="d2">Repetir este momento</button><button class="b s" id="d4">Ir a una actividad</button><button class="b s" id="d3">Volver al mapa</button>`);
   $('#d1').onclick = cierra; $('#d2').onclick = () => leccion(i, S.mom); $('#d3').onclick = () => { P().pos[LECCIONES[i].id] = S.mom; guarda(); mapa(i); };
-  if ($('#d4')) $('#d4').onchange = ev => leccion(i, +ev.target.value);
+  $('#d4').onclick = () => lista(i);
 }
 
 // ---------- S01 a S04 ----------
@@ -511,7 +535,7 @@ function mapa(ult, recien) {
   <g class="nodo" id="fin" role="button" tabindex="0" aria-disabled="${!(todas || S.rev)}" aria-label="Recordar el camino" opacity="${todas || S.rev ? 1 : .6}">${brillo(1580, 226, todas ? 110 : 40)}${cruz(1580, 262, .62)}<rect x="1484" y="306" width="188" height="34" rx="12" fill="#F6EDDA"/><text x="1578" y="329" text-anchor="middle" font-size="17" font-weight="700" fill="#3A2A1E">Recordar el camino</text>${act == 6 ? `<circle class="aro" cx="1580" cy="220" r="74" fill="none" stroke="#FFD35C" stroke-width="7"/>` : ''}</g>
   <g font-size="17" font-weight="700" fill="#F6EDDA" text-anchor="middle"><rect x="1496" y="372" width="170" height="128" rx="16" fill="#5a3424"/><text x="1581" y="402">Próximas épocas</text><g font-size="15" font-weight="400"><text x="1581" y="428">Nicea, siglo IV</text><text x="1581" y="450">Un monasterio</text><text x="1581" y="472">Cartagena de Indias</text></g></g>
   <g id="grupo">${q('bosco', { x: gx, y: gy, h: 104, brazos: 'saluda' })}${peregrino(p.av, { x: gx + 48, y: gy + 8, h: 84 })}<g id="grigio" style="cursor:pointer">${perro(gx - 44, gy + 8, .5)}</g></g></svg></div>
-  <div id="mbar"><div class="dice"><div class="ret">${retrato(GUIA)}</div><div class="txt" aria-live="polite"><small>${GUIA}</small><p id="mt"></p></div></div><nav><button class="b s" id="alb">Álbum</button><button class="b s" id="rin">Oración</button></nav></div>`;
+  <div id="mbar"><div class="dice"><div class="ret">${retrato(GUIA)}</div><div class="txt" aria-live="polite"><small>${GUIA}</small><p id="mt"></p></div></div><nav><button class="b s" id="alb">Álbum</button><button class="b s" id="rin">Oración</button><button class="b s" id="ira">Ir a…</button></nav></div>`;
   const di = t => { $('#mt').textContent = t; decir(GUIA, t); };
   di(recien && !todas ? '¡Se abrió un lugar nuevo! Descansa o sigue.' : todas ? 'El camino está lleno de color. ¿Lo recordamos?' : act == 0 && !ult ? 'Empecemos por la casa de Antioquía. ¡Tócala!' : 'Sigamos el camino. Toca el lugar que brilla.');
   const v = $('#mapa'), s = $('svg', v), foco = NX[act][0]; v.scrollLeft = foco / 1680 * s.clientWidth - v.clientWidth / 2;
@@ -525,7 +549,7 @@ function mapa(ult, recien) {
   });
   const fi = () => todas || S.rev ? recordar() : (SON.casi(), di('Primero recorramos los seis lugares.')); $('#fin').onclick = fi; $('#fin').onkeydown = tecla(fi);
   $('#grigio').onclick = () => { nota(180, 0, .12, 'square', .05); nota(150, .18, .14, 'square', .05); di('Grigio mueve la cola. ¡Está contento!'); };
-  $('#izq').onclick = perfiles; $('#pad').onclick = puerta; $('#alb').onclick = album; $('#rin').onclick = rincon;
+  $('#izq').onclick = perfiles; $('#pad').onclick = puerta; $('#alb').onclick = album; $('#rin').onclick = rincon; $('#ira').onclick = () => lista(Math.min(act, 5));
 }
 
 // Cierre del módulo: una pregunta por lección, sin perder
@@ -602,7 +626,7 @@ function empieza(d) {
   if (!g) try { g = JSON.parse(localStorage.getItem(CLAVE)); } catch (_) {}
   if (g && g.v == 1) S = Object.assign(S, g, { cfg: Object.assign(S.cfg, g.cfg) });
   aplica();
-  if (vuelve && P() && S.donde) { if (S.donde[0] == 'leccion') return leccion(S.donde[1], S.mom); if (S.donde[0] != 'portada') return mapa(); }
+  if (vuelve && P() && S.donde) { if (S.donde[0] == 'leccion') return leccion(S.donde[1], S.mom, S.sub); if (S.donde[0] != 'portada') return mapa(); }
   portada();
 }
 document.addEventListener('visibilitychange', () => document.hidden && calla());

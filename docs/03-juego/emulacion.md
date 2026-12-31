@@ -13,7 +13,14 @@ depende_de: [docs/03-juego/pantallas.md, docs/03-juego/mecanicas.md, docs/03-jue
 Descargar la carpeta completa y abrir `index.html`. No necesita internet ni instalación.
 
 - **Jugar:** el recorrido real, con las lecciones cerradas hasta terminar la anterior.
-- **Revisar, todo abierto:** todas las lecciones disponibles, un botón «Saltar» y, en la pausa, la lista de momentos.
+- **Revisar, todo abierto:** todas las lecciones disponibles.
+
+Para evaluar rápido, en los dos modos:
+
+- **Saltar** pasa a la siguiente actividad o momento sin completarlo. No guarda resultado de lo saltado.
+- **Ir a…**, en el mapa y en la pausa, abre cualquier actividad de cualquier lección.
+
+Son ayudas de la emulación y no forman parte del juego.
 
 ## Qué incluye
 
