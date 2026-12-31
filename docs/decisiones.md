@@ -74,4 +74,4 @@ Estados: **confirmada** (la aprobó la dirección del proyecto), **propuesta** (
 | P08 | Si las imágenes generadas se retocan a mano, y quién lo hace | Dirección, con propuesta de Claude | Antes de la etapa 7 |
 | P11 | Herramienta y presupuesto para generar imágenes, y si hay un computador con tarjeta gráfica | Dirección | Antes de la prueba de estilo |
 | P09 | Elegir la voz después de oír muestras | Dirección | Etapa 5 |
-| P10 | Nombre de los canales de las cinco listas de video | Claude, al transcribir | Etapa 4 |
+| P10 | Resuelto: ver `docs/04-arte/referencias-tono.md` | | |

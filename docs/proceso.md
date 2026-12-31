@@ -69,6 +69,7 @@ La dirección propuso seis etapas: doctrina, pedagogía, estructura del juego, p
 - **Cambio:** San Juan Bosco guía el viaje y seis santos de los primeros siglos reciben al niño en M01 (D44, D45). Se creó un catálogo de 131 personajes con instrucciones para generar sus imágenes (D46, D47).
 - **Problema resuelto:** si los santos hablan, se corre el riesgo de atribuirles lo que no dijeron. Se separó «adaptación» de «cita» (D48).
 - **Hallazgo:** las condiciones de Gemini prohíben usarlo en aplicaciones dirigidas a menores de 18 años, así que no se propone para el arte final (D49).
+- **Transcripción terminada:** 131 videos, en el computador de la dirección, con `herramientas/transcribir.py`. Los textos no están en el repositorio.
 - **Primera versión de los guiones:** se escribió antes de tener las transcripciones. Se ajustará el tono con ellas.
 
 ## Riesgos abiertos

@@ -38,6 +38,7 @@ Las reglas de `.claude/rules/` se cargan solas al abrir los archivos a los que s
 - No premiar, medir ni registrar la oración, los sacramentos o las respuestas de conciencia.
 - El repositorio es público: no subir datos personales ni textos, imágenes o música sin permiso registrado.
 - Licencias: el código es MIT; documentos, guiones, muestras y arte son CC BY-NC-SA 4.0. No mezclar recursos con licencia incompatible.
+- `herramientas/` contiene programas de apoyo a la documentación, no código del juego. No subir nunca las transcripciones de videos.
 - Usar los identificadores del glosario: `N1`, `M01`, `M01-L03`, `M01-L03-A02`, `M01-L03-O1`, `S05`, `D12`.
 
 ## Cambios de rumbo
