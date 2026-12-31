@@ -22,7 +22,7 @@ Toda lección de N1 tiene ocho momentos, siempre en este orden, y dura entre 8 y
 ## Reglas por momento
 
 - **Repaso:** en `M01-L01` se cambia por una bienvenida, porque no hay nada anterior.
-- **Relato:** la narración sigue la Escritura. No se añaden diálogos a Jesús, a Dios Padre ni a la Virgen. Un personaje ficticio puede comentar, y se nota que es ficticio.
+- **Relato:** la narración sigue la Escritura. No se añaden diálogos a Jesús, a Dios Padre ni a la Virgen. El santo guía o anfitrión puede comentar, con las reglas de `docs/04-arte/personajes.md` (D44, D48).
 - **Descubrimiento y práctica:** entre las dos cubren todos los objetivos de la ficha.
 - **Memoria:** la respuesta aparece completa, luego con huecos y al final sin texto. Decirla en voz alta es voluntario; el juego no graba ni evalúa la voz.
 - **Vida:** las opciones son creíbles. Una mala elección muestra su consecuencia con calma y permite elegir de nuevo.

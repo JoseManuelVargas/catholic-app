@@ -23,7 +23,7 @@ El índice completo es `docs/README.md`. Leer solo lo que pide la tarea:
 | Lección o actividad | `docs/02-pedagogia/estructura-leccion.md`, `docs/02-pedagogia/reglas.md`, `docs/02-pedagogia/matriz-aprendizaje.md` |
 | Pantalla, escena o mecánica | `docs/03-juego/concepto.md`, `escenas-vivas.md`, `epocas.md`, `recorrido.md`, `mecanicas.md` y `pantallas.md`, en la misma carpeta |
 | Patrón de una lección completa | `docs/03-juego/leccion-modelo.md` |
-| Dibujar o describir imágenes | `docs/04-arte/guia-visual.md`, `personajes.md` y `recursos.md`, en la misma carpeta |
+| Dibujar, describir o generar imágenes | `docs/04-arte/guia-visual.md`, `personajes.md`, `catalogo/README.md`, `generacion-imagenes.md` y `recursos.md`, en la misma carpeta |
 | Textos y voces de una lección | `docs/04-arte/guiones/README.md`, el guion de la lección, `docs/04-arte/voces.md` y `docs/04-arte/referencias-tono.md` |
 | Lectura, contraste, sonido y movimiento | `docs/04-arte/accesibilidad.md` |
 

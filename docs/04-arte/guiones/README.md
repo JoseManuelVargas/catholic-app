@@ -22,8 +22,8 @@ Un archivo por lección, con todo lo que se oye y se lee. Los guiones son borrad
 | Clave | Qué es |
 | --- | --- |
 | `N01` | Frase del narrador |
-| `G01` | Frase de Fermín, el guía |
-| `T01` | Frase del testigo |
+| `G01` | Frase de San Juan Bosco, el guía |
+| `T01` | Frase del santo anfitrión |
 | `V01` | Fórmula del catecismo u oración |
 | `E01` | Elemento de la escena viva que se toca |
 
@@ -39,7 +39,8 @@ Un archivo por lección, con todo lo que se oye y se lee. Los guiones son borrad
 - Sin adjetivos que supongan si juega un niño o una niña.
 - Sin palabras entre comillas de Jesús, de Dios Padre, de la Virgen ni de los ángeles. Lo que dijeron se narra. Si más adelante se incluye una cita, se copia de Straubinger o Torres Amat después de cotejarla.
 - El error se comenta con una razón, nunca con «mal» o «incorrecto».
-- Los testigos hablan de lo que vivían, sin citar documentos posteriores a su siglo.
+- Los santos hablan de lo que vivieron, sin citar nada posterior a su siglo. Cada guion indica en qué se apoyan sus frases.
+- Las frases de los santos son **adaptaciones**, no citas. Una cita verdadera se marca con su obra y se coteja antes de usarla.
 
 ## Antes de grabar
 

@@ -53,7 +53,9 @@ Las rutas dentro de los documentos parten de la raíz del repositorio.
 | Documento | Para qué |
 | --- | --- |
 | [guia-visual.md](04-arte/guia-visual.md) | Estilo, colores, letra y criterios para lo sagrado |
-| [personajes.md](04-arte/personajes.md) | Guía, testigos, niños de hoy y avatares |
+| [personajes.md](04-arte/personajes.md) | Guía, santos anfitriones, niños de hoy y avatares |
+| [catalogo/](04-arte/catalogo/README.md) | 131 personajes sagrados, bíblicos, santos e históricos, con instrucciones para generarlos |
+| [generacion-imagenes.md](04-arte/generacion-imagenes.md) | Herramientas para las imágenes con aspecto 3D, costo, licencia y método |
 | [guiones/](04-arte/guiones/README.md) | Textos y voces de las seis lecciones de M01 |
 | [referencias-tono.md](04-arte/referencias-tono.md) | Cursos en video que ayudan con el tono, y cómo se usan |
 | [voces.md](04-arte/voces.md) | Cómo se genera la voz y con qué licencia |

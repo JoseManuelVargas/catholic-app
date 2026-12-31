@@ -64,6 +64,11 @@ La dirección propuso seis etapas: doctrina, pedagogía, estructura del juego, p
 - **Licencia:** la dirección eligió CC BY-NC-SA 4.0 para el contenido; el código sigue con MIT (D37).
 - **Corrección de la etapa 3:** en la escena de Tobías, el ángel aparecía después de la despedida. En el libro lo encuentra antes de partir; se corrigió el orden.
 - **Hallazgo:** en el arte cristiano más antiguo casi no hay cruces sencillas y Jesús suele aparecer joven y sin barba. Se tuvo en cuenta en `docs/04-arte/guia-visual.md`.
+- **Primera propuesta de personajes:** un guía ficticio, Fermín, con testigos ficticios de cada época. No se aprobó.
+- **Pedido:** usar santos y personajes católicos reales, porque motivan a los niños a amar y desear la santidad, y preparar lo necesario para generar imágenes en 3D muy atractivas, católicas y tradicionales.
+- **Cambio:** San Juan Bosco guía el viaje y seis santos de los primeros siglos reciben al niño en M01 (D44, D45). Se creó un catálogo de 131 personajes con instrucciones para generar sus imágenes (D46, D47).
+- **Problema resuelto:** si los santos hablan, se corre el riesgo de atribuirles lo que no dijeron. Se separó «adaptación» de «cita» (D48).
+- **Hallazgo:** las condiciones de Gemini prohíben usarlo en aplicaciones dirigidas a menores de 18 años, así que no se propone para el arte final (D49).
 - **Primera versión de los guiones:** se escribió antes de tener las transcripciones. Se ajustará el tono con ellas.
 
 ## Riesgos abiertos

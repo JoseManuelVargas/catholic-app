@@ -10,13 +10,21 @@ El aspecto final se mejora durante el desarrollo (D34). Esta guía fija lo que n
 
 ## Estilo
 
-Libro ilustrado en 2D. Cada época toma prestado el arte de su tiempo, pero las caras, las proporciones y el trazo son iguales en todo el juego.
+Ilustración con aspecto 3D, inspirada en la **talla policromada** de las iglesias y en los pesebres: figuras con volumen, madera pintada a mano, telas ricas y luz de vela. Es una tradición católica muy presente en América y no se parece a una película o aplicación conocida.
 
-- Contorno de tinta marrón, de grosor irregular, como hecho a mano. Nunca negro puro.
-- Formas simples, ojos expresivos y manos claras. Personas de unas cinco cabezas de alto.
-- Textura suave de muro, papel o vidrio según la época.
-- Dos estados por elemento: **dormido**, solo línea; y **despierto**, a color y con movimiento.
-- Sin degradados brillantes, brillos metálicos ni aspecto de plástico en 3D.
+- «3D» describe cómo se ve la imagen. No obliga a que el juego sea en 3D en tiempo real; eso se decide en la etapa 6.
+- Caras expresivas y hermosas, ojos naturales, manos claras. Personas de unas cinco cabezas de alto.
+- Textura suave de talla y pincel. Nunca plástico, muñeco de juguete ni piel de fotografía.
+- Dorados discretos en nimbos y bordes, como el estofado de las imágenes antiguas.
+- Dos estados por elemento: **dormido**, dibujo plano en el muro con línea de tinta marrón; y **despierto**, la figura cobra volumen, color y movimiento.
+- El fondo sigue el arte de cada época: fresco, mosaico, manuscrito, vitral. Las figuras que despiertan comparten el mismo estilo 3D en todo el juego.
+
+### Dos registros
+
+| Registro | Para quién | Diferencia |
+| --- | --- | --- |
+| Figura | Santos, personajes bíblicos e históricos, niños de hoy | Proporciones estilizadas, gesto alegre y cercano |
+| Sagrado | Jesús, la Virgen y los ángeles | Proporciones naturales, serenidad y majestad; nunca aspecto de dibujo animado |
 
 ## Color de la primera época
 
@@ -62,12 +70,12 @@ El [Concilio de Trento, sesión 25](https://history.hanover.edu/texts/trent/ct25
 | Trinidad | Tres luces iguales que forman una sola | Tres personas idénticas, un rostro triple o un triángulo que se arma |
 | Virgen María | Manto azul, vestido sobrio, nimbo. Joven y serena | Adornos llamativos o sensuales |
 | Ángeles | Figura humana joven, túnica larga, luz suave. Las alas aparecen al darse a conocer | Bebés, hadas o superhéroes |
-| Santos | Rasgos y objetos de su iconografía. Nimbo sencillo | Chistes sobre su martirio |
+| Santos | Rasgos y objetos de su iconografía tradicional. Nimbo de aro fino. Alegres, fuertes y cercanos | Chistes sobre su martirio, ropa moderna o instrumentos de martirio en primer plano |
 | Demonio | Serpiente pequeña en el paraíso; luces que se apagan en la caída de los ángeles | Monstruo que asusta, personaje simpático o rival con igual poder |
 | Adán y Eva | Adultos, cubiertos por el follaje hasta los hombros | Desnudez o Eva como única culpable |
 | Santa Cruz | Madera sencilla, quieta | Arma, llave, moneda o amuleto |
 
-Jesús, la Virgen, los ángeles y los santos se ven dentro de la obra de arte, y no caminan por el mapa.
+Jesús, la Virgen y los ángeles se ven dentro de la obra de arte, y no caminan por el mapa. Los santos guías y anfitriones sí acompañan al niño (D44).
 
 ## Exactitud de la primera época
 
@@ -80,15 +88,10 @@ Jesús, la Virgen, los ángeles y los santos se ven dentro de la obra de arte, y
 | Jesús joven y sin barba | Era lo habitual. Se cambia a propósito (D42) | Decisión del proyecto |
 | Casa de Antioquía | Casa de patio, muros encalados, lámparas de aceite, vasijas de barro | Por cotejar |
 | Ropa | Túnica y manto; sandalias. Colores de tierra | Por cotejar |
-| Félix | Los *fossores* cavaban las galerías. Que también pinte es una libertad del relato | Por cotejar |
+| Catacumba de San Calixto | San Calixto la organizó por encargo del papa Ceferino ([resumen de EWTN](https://www.ewtn.com/es/catolicismo/santos/calixto-14802)) | Comprobado en ese resumen |
 
-## Instrucción base para generar imágenes
+## Instrucciones para generar imágenes
 
-Si se usa inteligencia artificial para bocetos, partir de este texto y añadir la escena del guion:
-
-> Ilustración 2D para libro infantil católico, estilo fresco romano antiguo simplificado, contorno de tinta marrón hecho a mano, colores de tierra sobre muro cal, luz cálida y serena, composición horizontal con pocas figuras, vestimenta del siglo [siglo], sin texto, sin marcas de agua.
-
+- Las instrucciones completas de cada personaje y escena están en `docs/04-arte/catalogo/instrucciones.json`, en inglés, porque los modelos suelen responder mejor en ese idioma.
+- El método, las herramientas y la revisión están en `docs/04-arte/generacion-imagenes.md`.
 - No pedir «al estilo de» un artista vivo, una película o una aplicación.
-- Una persona revisa manos, rostros, ropa y símbolos antes de aceptarla.
-- Toda imagen de Jesús, la Virgen o los santos pasa también por el revisor doctrinal.
-- Registrar herramienta, fecha e instrucción en `docs/04-arte/recursos.md`.

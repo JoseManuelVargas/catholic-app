@@ -13,8 +13,8 @@ Propuesta: generar la voz una sola vez en un computador, con una herramienta de 
 | Voz | Quién | Frases | Palabras |
 | --- | --- | --- | --- |
 | `N` | Narrador | 48 | 344 |
-| `G` | Fermín | 237 | 1.617 |
-| `T` | Marcia y Félix | 12 | 101 |
+| `G` | San Juan Bosco | 237 | 1.617 |
+| `T` | Seis santos anfitriones | 12 | 101 |
 | `V` | Fórmulas y oraciones | 30 | 244 |
 | **Total** | | **327** | **2.306** |
 
@@ -36,7 +36,8 @@ Consultadas el 31 de diciembre de 2026. Ninguna se ha oído ni probado todavía.
 
 - La licencia del programa, del modelo y de la voz debe permitir publicar los audios con CC BY-NC-SA 4.0 y en Google Play. Se anotan las tres.
 - Si se imita una voz de muestra, su dueño lo autoriza por escrito. Nunca se imita la voz de los cursos de video, de un sacerdote conocido ni de un famoso.
-- No se genera una voz para Jesús, Dios Padre, la Virgen, los ángeles ni los santos. El narrador cuenta lo que dijeron.
+- No se genera una voz para Jesús, Dios Padre, la Virgen ni los ángeles. El narrador cuenta lo que dijeron.
+- Los santos guías y anfitriones sí tienen voz. Es una interpretación: no se presenta como su voz real ni se imitan grabaciones.
 - Propuesta: las oraciones y fórmulas (`V`) las graba una persona, por ejemplo un catequista. Son pocas y piden naturalidad.
 - La zona de padres informa que hay voces generadas por computador.
 - Una persona escucha todos los audios antes de aceptarlos. Se revisan nombres propios, acentos, pausas y tono.

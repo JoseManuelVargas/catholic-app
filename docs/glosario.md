@@ -22,12 +22,13 @@ Usar siempre estos términos en documentos, guiones y código. Las definiciones 
 | Lugar | Punto del mapa que corresponde a una lección | |
 | Época | Siglo y lugar donde transcurre un módulo | |
 | Escena viva | Obra de arte que el niño despierta al tocarla | |
-| Testigo | Cristiano ficticio que recibe al peregrino en una época | |
+| Anfitrión | Santo o personaje real que recibe al peregrino en un lugar o época | |
 | Pantalla | Vista de la aplicación | `S05` |
 | Estampa | Imagen con una frase que se guarda al terminar una lección | |
 | Ficha doctrinal | Documento con la idea central, las fuentes y los errores que se deben evitar de una lección | Mismo que la lección |
 | Avatar | Personaje que representa al niño | |
-| Guía | Personaje ficticio que acompaña y explica | |
+| Guía | San Juan Bosco, que acompaña al peregrino en todo el viaje | |
+| Adaptación | Frase escrita para el juego y puesta en boca de un santo. No es una cita | |
 | Zona de padres | Área para adultos con el avance y los ajustes | |
 | Revisor doctrinal | Persona que comprueba la fidelidad del contenido | |
 

@@ -50,9 +50,15 @@ Estados: **confirmada** (la aprobó la dirección del proyecto), **propuesta** (
 | D38 | Los videos se transcriben con herramientas de Python y no se suben las transcripciones | Método: confirmada, 2026-12-31. No subirlas: propuesta | Gasta menos y respeta que son obra de terceros |
 | D39 | La voz de la aplicación se genera con una herramienta de Python de licencia abierta | Propuesta, a partir de una idea de la dirección del proyecto | Permite corregir una frase sin volver a un estudio. Ver `docs/04-arte/voces.md` |
 | D40 | Las oraciones las graba una persona; el resto puede ser voz generada | Propuesta | Una oración pide naturalidad y respeto |
-| D41 | Guía: Fermín, un peregrino mayor con farol, y su perro Migas | Propuesta | Atraviesa todas las épocas; el humor queda lejos de lo sagrado |
+| D41 | Guía: Fermín, un peregrino ficticio, y su perro Migas | Sustituida por D44 y D45 | |
 | D42 | Jesús se dibuja con sus rasgos tradicionales, aunque la escena imite un fresco antiguo | Propuesta | Un niño debe reconocerlo; el arte más antiguo lo mostraba joven y sin barba |
 | D43 | Letra Andika en todo el juego | Propuesta; se comprueba en la etapa 5 | Hecha para quien empieza a leer y con licencia abierta |
+| D44 | Los personajes del juego son santos y figuras católicas reales, no inventadas | Confirmada, 2026-12-31 | Motiva a los niños a amar a los santos y a querer ser santos |
+| D45 | Guía: San Juan Bosco, con Grigio, su perro; compañero: Santo Domingo Savio | Propuesta | Santo educador de niños, un niño santo, y un perro que él mismo describió |
+| D46 | Las imágenes tienen aspecto 3D, muy atractivo, católico y tradicional | Confirmada, 2026-12-31 | Pedido de la dirección del proyecto |
+| D47 | El estilo 3D se inspira en la talla policromada de las iglesias y los pesebres | Propuesta | Es 3D, es tradición católica y distingue al juego de otros |
+| D48 | Las frases de los santos son adaptaciones apoyadas en una fuente, nunca citas inventadas. Jesús, la Virgen y los ángeles no hablan con palabras inventadas | Propuesta | Permite que los santos sean cercanos sin atribuirles lo que no dijeron |
+| D49 | Las imágenes se generan con FLUX, GPT Image o Qwen; Gemini queda fuera del arte final mientras no se aclaren sus condiciones | Propuesta | Las condiciones de Gemini prohíben usar el servicio en aplicaciones para menores de 18 |
 
 ## Pendientes
 
@@ -65,6 +71,7 @@ Estados: **confirmada** (la aprobó la dirección del proyecto), **propuesta** (
 | P05 | Comprobar que el nombre está libre en Google Play y como marca | Dirección, con ayuda de Claude | Antes de la etapa 8 |
 | P06 | Tecnología | Claude propone, la dirección aprueba | Etapa 6 |
 | P07 | Resuelto en D37 | | |
-| P08 | Quién hace el arte final: ilustrador, inteligencia artificial con retoque, o ambos | Dirección, con propuesta de Claude | Antes de la etapa 7 |
+| P08 | Si las imágenes generadas se retocan a mano, y quién lo hace | Dirección, con propuesta de Claude | Antes de la etapa 7 |
+| P11 | Herramienta y presupuesto para generar imágenes, y si hay un computador con tarjeta gráfica | Dirección | Antes de la prueba de estilo |
 | P09 | Elegir la voz después de oír muestras | Dirección | Etapa 5 |
 | P10 | Nombre de los canales de las cinco listas de video | Claude, al transcribir | Etapa 4 |

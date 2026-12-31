@@ -25,7 +25,9 @@ Cada etapa se cierra cuando la dirección del proyecto aprueba su documentación
 ### Etapa 4. Personajes, guion y multimedia
 
 - `docs/04-arte/guia-visual.md`: estilo, colores, tipografía y criterios para lo sagrado.
-- `docs/04-arte/personajes.md`: guía, testigos y avatares.
+- `docs/04-arte/personajes.md`: guía, santos anfitriones y avatares.
+- `docs/04-arte/catalogo/`: personajes bíblicos, santos e históricos, con instrucciones para generar sus imágenes.
+- `docs/04-arte/generacion-imagenes.md`: herramientas, costo, licencia y método.
 - `docs/04-arte/guiones/`: textos y voces de cada lección de M01.
 - `docs/04-arte/referencias-tono.md`: cursos en video y cómo se usan.
 - `docs/04-arte/voces.md`: generación de voz y licencias.

@@ -6,7 +6,7 @@ depende_de: [docs/03-juego/concepto.md, docs/03-juego/epocas.md, docs/02-pedagog
 ---
 # Escenas vivas
 
-Una escena viva es una obra de arte de la época que el niño despierta con los dedos. Cada toque hace avanzar el relato, da color, movimiento y sonido, y enseña una cosa.
+Una escena viva es una obra de arte de la época que el niño despierta con los dedos. Dormida es un dibujo plano en el muro; al tocarla, sus figuras cobran volumen y color. Cada toque hace avanzar el relato, da color, movimiento y sonido, y enseña una cosa.
 
 La muestra `muestras/escena-viva.html` enseña el comportamiento esperado. Es una referencia de diseño, no código para reutilizar.
 
@@ -34,7 +34,7 @@ Una revisión de [43 estudios con 2.147 niños](https://pmc.ncbi.nlm.nih.gov/art
 | --- | --- | --- |
 | Animales, plantas, agua, objetos | Saltan, vuelan, suenan, crecen | |
 | Personas corrientes | Saludan, miran, hacen su tarea | Burla o caída cómica |
-| Santos y ángeles | Gesto sereno: miran, bendicen, señalan a Dios | Cosquillas, bailes o caras graciosas |
+| Santos y ángeles | Gesto propio y cercano: sonríen, saludan, muestran su símbolo, señalan a Dios | Cosquillas, bailes o caras graciosas |
 | Jesús y la Virgen | La escena se calma, la luz se acerca y suena un canto suave | Reacciones cómicas o palabras inventadas |
 | Dios Padre | No es un punto de toque; su acción se ve en lo creado | Figura que responde al dedo |
 | La Cruz y la Eucaristía | Quietud y luz | Movimiento de juguete |

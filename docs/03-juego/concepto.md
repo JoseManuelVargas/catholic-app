@@ -26,7 +26,7 @@ El peregrino recibe un mapa dibujado a tinta, sin color. Cada módulo es una ép
 - El viaje está en `docs/03-juego/epocas.md`.
 - El comportamiento de las obras está en `docs/03-juego/escenas-vivas.md`.
 
-- Las épocas y los lugares son reales; el peregrino, el guía y los testigos son ficticios.
+- Las épocas y los lugares son reales; los guías y anfitriones son santos y personajes reales. Solo son ficticios el peregrino y los niños de hoy.
 - Las historias de la Biblia se ven dentro de la obra de arte. El niño las despierta y las contempla, pero no cambia lo que ocurrió.
 - El color significa «esto ya lo aprendí». Nunca significa gracia, santidad ni salvación.
 
@@ -35,9 +35,10 @@ El peregrino recibe un mapa dibujado a tinta, sin color. Cada módulo es una ép
 | Tipo | Papel | Límite |
 | --- | --- | --- |
 | Peregrino | Avatar del niño | No interviene en los hechos sagrados ni los cambia |
-| Guía | Personaje ficticio que acompaña, pregunta y da pistas | No habla en nombre de Dios. Su diseño y nombre son de la etapa 4 |
-| Testigo | Cristiano ficticio de cada época que recibe al peregrino | Se nota que es ficticio |
-| Personajes sagrados | Aparecen en relatos y estampas | No se controlan, no dan premios y no dicen palabras inventadas |
+| Guía | San Juan Bosco, sacerdote y maestro de niños, acompaña, pregunta y da pistas | No habla en nombre de Dios ni administra sacramentos en el juego. Ver `docs/04-arte/personajes.md` |
+| Anfitrión | Santo de cada época que recibe al peregrino y cuenta lo que vivió | Lo que dice se apoya en una fuente y se marca como adaptación |
+| Compañero | Santo Domingo Savio, un niño santo que reza y camina con el peregrino | No habla en la primera versión |
+| Jesús, la Virgen y los ángeles | Aparecen en relatos y estampas | No se controlan, no dan premios y no dicen palabras inventadas |
 
 ## Ciclo de juego
 

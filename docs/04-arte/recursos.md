@@ -10,7 +10,7 @@ Lista de todo lo que hay que producir para la primera versión. El detalle de ca
 
 ## Nombres de archivo
 
-`<lección>-<clave>-<estado>`, por ejemplo `M01-L03-E05-dormido` y `M01-L03-E05-despierto`. Lo compartido usa `COM-`, como `COM-fermin-saluda`.
+`<lección>-<clave>-<estado>`, por ejemplo `M01-L03-E05-dormido` y `M01-L03-E05-despierto`. Lo compartido usa `COM-`, como `COM-san-juan-bosco-saluda`.
 
 ## Escenas vivas
 
@@ -33,9 +33,10 @@ Las escenas de `ordenar` reutilizan dibujos de la escena viva siempre que sea po
 | --- | --- |
 | Mapa | Primera época con seis lugares, en línea y a color; niebla para lo demás |
 | Estampas | 6 para guardar, más el marco del álbum |
-| Fermín | 7 gestos |
-| Migas | 5: camina, sentado, mueve la cola, travesura y echado |
-| Testigos | Marcia y Félix, 3 gestos cada uno |
+| San Juan Bosco | 7 gestos |
+| Santo Domingo Savio | 4: camina, escucha, se alegra y reza |
+| Grigio | 5: camina, sentado, mueve la cola, corre y echado |
+| Anfitriones | San Bernabé, San Calixto, Santa Cecilia, San Justino, Santa Inés y San Ireneo, 3 gestos cada uno |
 | Niños de hoy | 4 niños; 6 escenas de `vida`, con una imagen por opción |
 | Oración | 6 imágenes quietas |
 | Avatar | Piezas de `docs/04-arte/personajes.md`, en tres vistas |
@@ -71,11 +72,11 @@ Ningún archivo entra en la aplicación sin su fila completa. Se aceptan obras p
 | Letra Andika | SIL | Página oficial | OFL | Por descargar | | |
 | `muestras/escena-viva.html` | Claude | Este proyecto | CC BY-NC-SA 4.0 | 2026-12-31 | | Dirección, solo la idea |
 
-Las imágenes hechas con inteligencia artificial pueden no tener la misma protección que una obra humana. Hay que consultarlo en Colombia antes de usarlas como arte final (P08).
+Las imágenes hechas solo con inteligencia artificial no tienen protección de derecho de autor en Colombia, según la autoridad nacional. Ver `docs/04-arte/generacion-imagenes.md`.
 
 ## Orden de producción
 
 1. M01-L01 completa: es la lección de la prueba de la etapa 5. Para la prueba bastan bocetos.
-2. Fermín, Migas y el avatar.
+2. San Juan Bosco, Grigio, Santo Domingo Savio y el avatar.
 3. Tras la prueba, el arte final de M01-L01.
 4. Las otras cinco lecciones, en orden.

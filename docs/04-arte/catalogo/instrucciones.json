@@ -1,0 +1,1447 @@
+{
+ "version": 1,
+ "licencia": "CC BY-NC-SA 4.0",
+ "evitar": "photograph, plastic toy look, caricature, oversized eyes, comic expression, sensual or immodest clothing, modern clothing, gore, horror, neon colours, extra fingers, deformed hands, text, watermark",
+ "imagenes": [
+  {
+   "clave": "jesus-nino",
+   "nombre": "Niño Jesús",
+   "grupo": "sagradas",
+   "tipo": "sagrado",
+   "modulos": [
+    "M02",
+    "M12"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. the Child Jesus, about seven years old, light cream tunic, bare feet, short brown hair, serene and kind face, thin golden halo with a cross inside. noble natural proportions, serene and majestic, not cartoonish, clear hands with five fingers, full body, front view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "jesus-maestro",
+   "nombre": "Jesús, vida pública",
+   "grupo": "sagradas",
+   "tipo": "sagrado",
+   "modulos": [
+    "M01",
+    "M02",
+    "M08"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Jesus Christ as teacher, about thirty-three, short beard, shoulder-length brown hair, seamless off-white tunic with deep red mantle, right hand slightly raised in blessing, thin golden halo with a cross inside, calm majestic and approachable. noble natural proportions, serene and majestic, not cartoonish, clear hands with five fingers, full body, front view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "jesus-crucificado",
+   "nombre": "Jesús en la cruz",
+   "grupo": "sagradas",
+   "tipo": "sagrado",
+   "modulos": [
+    "M02",
+    "M05",
+    "M16"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Jesus Christ crucified on a plain wooden cross, head bowed, ample white loincloth, crown of thorns, no visible gore, soft light around the cross, deep reverence. noble natural proportions, serene and majestic, not cartoonish, clear hands with five fingers, full body, front view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "jesus-resucitado",
+   "nombre": "Jesús resucitado",
+   "grupo": "sagradas",
+   "tipo": "sagrado",
+   "modulos": [
+    "M02",
+    "M05",
+    "M12"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. the Risen Christ, radiant white robe, small discreet wounds on hands and feet, holding a white banner with a red cross, dawn light, joyful majesty. noble natural proportions, serene and majestic, not cartoonish, clear hands with five fingers, full body, front view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "sagrado-corazon",
+   "nombre": "Sagrado Corazón de Jesús",
+   "grupo": "sagradas",
+   "tipo": "sagrado",
+   "modulos": [
+    "M16"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. the Sacred Heart of Jesus, white tunic and red mantle, pointing to his heart surmounted by a small flame and cross and circled by thorns, warm golden glow, traditional devotional composition. noble natural proportions, serene and majestic, not cartoonish, clear hands with five fingers, full body, front view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "virgen-anunciacion",
+   "nombre": "Virgen María, Anunciación",
+   "grupo": "sagradas",
+   "tipo": "sagrado",
+   "modulos": [
+    "M02",
+    "M04",
+    "M05"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. the Blessed Virgin Mary at the Annunciation, young and modest, white veil, soft rose tunic and blue mantle, kneeling in prayer, white lily in a vase nearby, thin golden halo. noble natural proportions, serene and majestic, not cartoonish, clear hands with five fingers, full body, front view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "virgen-madre",
+   "nombre": "Virgen María con el Niño",
+   "grupo": "sagradas",
+   "tipo": "sagrado",
+   "modulos": [
+    "M02",
+    "M14"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. the Blessed Virgin Mary holding the Child Jesus, blue mantle over a white veil, red tunic, tender and dignified, thin golden halos. noble natural proportions, serene and majestic, not cartoonish, clear hands with five fingers, full body, front view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "virgen-dolorosa",
+   "nombre": "Virgen María al pie de la cruz",
+   "grupo": "sagradas",
+   "tipo": "sagrado",
+   "modulos": [
+    "M02",
+    "M05",
+    "M16"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Our Lady of Sorrows standing at the foot of the cross, dark blue mantle, hands joined, quiet dignified sorrow. noble natural proportions, serene and majestic, not cartoonish, clear hands with five fingers, full body, front view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "virgen-inmaculada",
+   "nombre": "Inmaculada Concepción",
+   "grupo": "sagradas",
+   "tipo": "sagrado",
+   "modulos": [
+    "M14"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. the Immaculate Conception, white tunic and blue mantle, hands joined, crown of twelve stars, crescent moon under her feet, small defeated serpent below, in the spirit of Spanish baroque devotional sculpture. noble natural proportions, serene and majestic, not cartoonish, clear hands with five fingers, full body, front view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "virgen-asunta",
+   "nombre": "Asunción de la Virgen",
+   "grupo": "sagradas",
+   "tipo": "sagrado",
+   "modulos": [
+    "M05",
+    "M14"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. the Assumption of the Blessed Virgin Mary, lifted by reverent angels on soft clouds, white and blue garments, eyes raised to heaven, golden light. noble natural proportions, serene and majestic, not cartoonish, clear hands with five fingers, full body, front view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "virgen-chiquinquira",
+   "nombre": "Nuestra Señora de Chiquinquirá",
+   "grupo": "sagradas",
+   "tipo": "sagrado",
+   "modulos": [
+    "M14"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Our Lady of the Rosary of Chiquinquira, Mary holding the Child and a rosary, standing on a crescent moon, Saint Anthony of Padua at the left and Saint Andrew at the right, faithful to the sixteenth-century Colombian painting. noble natural proportions, serene and majestic, not cartoonish, clear hands with five fingers, full body, front view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-gabriel",
+   "nombre": "San Gabriel Arcángel",
+   "grupo": "sagradas",
+   "tipo": "sagrado",
+   "modulos": [
+    "M02",
+    "M04"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Gabriel the Archangel, noble young adult figure, white and gold robe, large feathered wings, holding a white lily, bowing with respect. noble natural proportions, serene and majestic, not cartoonish, clear hands with five fingers, full body, front view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-miguel",
+   "nombre": "San Miguel Arcángel",
+   "grupo": "sagradas",
+   "tipo": "sagrado",
+   "modulos": [
+    "M01",
+    "M16"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Michael the Archangel, noble young warrior, silver and gold armour, blue mantle, large wings, sword lowered in victory, small shadowy defeated dragon under his foot, brave but not frightening. noble natural proportions, serene and majestic, not cartoonish, clear hands with five fingers, full body, front view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-rafael",
+   "nombre": "San Rafael Arcángel",
+   "grupo": "sagradas",
+   "tipo": "sagrado",
+   "modulos": [
+    "M01"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Raphael the Archangel as a traveller, noble young adult, simple travelling cloak and staff, gentle golden light and wings just revealed, a fish at his side. noble natural proportions, serene and majestic, not cartoonish, clear hands with five fingers, full body, front view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "angel-guarda",
+   "nombre": "Ángel de la guarda",
+   "grupo": "sagradas",
+   "tipo": "sagrado",
+   "modulos": [
+    "M01",
+    "M16"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. a guardian angel, noble young adult with large soft wings and long white robe, watching over a walking child, one hand pointing to heaven, protective and serene. noble natural proportions, serene and majestic, not cartoonish, clear hands with five fingers, full body, front view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "adan",
+   "nombre": "Adán",
+   "grupo": "biblia-antiguo",
+   "tipo": "figura",
+   "modulos": [
+    "M01",
+    "M13"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Adam in the garden of Eden, adult man with short beard, fully covered up to the shoulders by dense foliage, thoughtful. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "eva",
+   "nombre": "Eva",
+   "grupo": "biblia-antiguo",
+   "tipo": "figura",
+   "modulos": [
+    "M01",
+    "M13"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Eve in the garden of Eden, adult woman with long brown hair, fully covered up to the shoulders by dense foliage, thoughtful. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "noe",
+   "nombre": "Noé",
+   "grupo": "biblia-antiguo",
+   "tipo": "figura",
+   "modulos": [
+    "M13"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Noah, elderly man with long white beard, rough work tunic, holding a white dove with an olive branch, wooden ark behind him. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "abraham",
+   "nombre": "Abraham",
+   "grupo": "biblia-antiguo",
+   "tipo": "figura",
+   "modulos": [
+    "M13"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Abraham the patriarch, old man with grey beard, nomadic woollen cloak and staff, looking up at a starry sky with trust. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "isaac",
+   "nombre": "Isaac",
+   "grupo": "biblia-antiguo",
+   "tipo": "figura",
+   "modulos": [
+    "M13"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Isaac as a young boy, simple wool tunic, carrying a small bundle of wood, trusting look. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "jose-egipto",
+   "nombre": "José, hijo de Jacob",
+   "grupo": "biblia-antiguo",
+   "tipo": "figura",
+   "modulos": [
+    "M13"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Joseph son of Jacob, young man in a long multicoloured tunic, kind and dreamy face, golden wheat behind him. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "moises",
+   "nombre": "Moisés",
+   "grupo": "biblia-antiguo",
+   "tipo": "figura",
+   "modulos": [
+    "M06",
+    "M13"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Moses, strong old man with long grey beard, red mantle, holding two stone tablets, wooden staff, soft rays of light from his face. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "aaron",
+   "nombre": "Aarón",
+   "grupo": "biblia-antiguo",
+   "tipo": "figura",
+   "modulos": [
+    "M10",
+    "M13"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Aaron the high priest, priestly robes with breastplate of twelve stones, holding a flowering rod. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "david-nino",
+   "nombre": "David, pastor",
+   "grupo": "biblia-antiguo",
+   "tipo": "figura",
+   "modulos": [
+    "M13"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. young David the shepherd, red-haired boy, short wool tunic, sling and shepherd staff, sheep around him, confident smile. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "david-rey",
+   "nombre": "David, rey",
+   "grupo": "biblia-antiguo",
+   "tipo": "figura",
+   "modulos": [
+    "M04",
+    "M13"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. King David, mature man with crown and royal mantle, playing a small harp, eyes raised in praise. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "isaias",
+   "nombre": "Isaías",
+   "grupo": "biblia-antiguo",
+   "tipo": "figura",
+   "modulos": [
+    "M02",
+    "M13"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Isaiah the prophet, bearded man in a striped mantle, holding an open scroll, pointing to a distant light. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "elias",
+   "nombre": "Elías",
+   "grupo": "biblia-antiguo",
+   "tipo": "figura",
+   "modulos": [
+    "M13"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Elijah the prophet, rugged man in a fur mantle, a raven bringing him bread by a stream. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "tobias",
+   "nombre": "Tobías, el joven",
+   "grupo": "biblia-antiguo",
+   "tipo": "figura",
+   "modulos": [
+    "M01"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. young Tobias, teenage traveller in short tunic and cloak, holding a large fish, small friendly dog beside him. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "tobias-padre",
+   "nombre": "Tobías, el padre",
+   "grupo": "biblia-antiguo",
+   "tipo": "figura",
+   "modulos": [
+    "M01"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. old Tobias the father, blind elderly man with white beard, modest robe, hand raised in blessing. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "sara-raguel",
+   "nombre": "Sara, esposa de Tobías",
+   "grupo": "biblia-antiguo",
+   "tipo": "figura",
+   "modulos": [
+    "M01"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Sara the wife of Tobias, young bride with modest embroidered veil, kneeling in prayer beside an oil lamp. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-jose",
+   "nombre": "San José",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M02",
+    "M15"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Joseph, strong gentle man in his thirties, short brown beard, brown and ochre tunic, holding a flowering staff with white lilies, carpenter tools beside him, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "santa-ana",
+   "nombre": "Santa Ana",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M14"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Anne, elderly dignified woman, green mantle and white veil, teaching the child Mary to read from a scroll, thin halos. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-joaquin",
+   "nombre": "San Joaquín",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M14"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Joachim, elderly man with white beard and shepherd staff, carrying two doves in a basket, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "santa-isabel",
+   "nombre": "Santa Isabel",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M04",
+    "M05"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Elizabeth, older joyful woman in veil and ochre mantle, arms open in welcome, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-zacarias",
+   "nombre": "San Zacarías",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M05"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Zechariah, elderly Jewish priest in temple robes, holding a censer and a small writing tablet, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-juan-bautista",
+   "nombre": "San Juan Bautista",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M01",
+    "M07"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint John the Baptist, lean bearded man, camel-hair garment with leather belt and red mantle, holding a slender reed cross, lamb at his feet, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "pastores",
+   "nombre": "Pastores de Belén",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M02",
+    "M12"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. humble shepherds of Bethlehem, wool cloaks, lantern and sheep, faces full of wonder. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "reyes-magos",
+   "nombre": "Reyes Magos",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M12"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. the three Magi, an old man, a middle-aged man and a young African man, rich eastern royal robes, carrying gold, frankincense and myrrh, a star above. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-simeon",
+   "nombre": "San Simeón",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M05"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Simeon, very old man with white beard in the temple, tenderly holding the infant Jesus, eyes full of tears of joy, thin halos. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-pedro",
+   "nombre": "San Pedro",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M01",
+    "M03"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Peter the Apostle, sturdy man with short curly white hair and beard, blue tunic and golden-yellow mantle, holding two keys, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-andres",
+   "nombre": "San Andrés",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M01",
+    "M14"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Andrew the Apostle, man with long grey beard, green mantle, X-shaped wooden cross and fishing net, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "santiago-mayor",
+   "nombre": "Santiago el Mayor",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M01"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint James the Greater, bearded man in pilgrim cloak with scallop shell, staff and wide hat, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-juan-apostol",
+   "nombre": "San Juan",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M01",
+    "M02"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint John the Apostle, young beardless man, green tunic and red mantle, holding a book, an eagle nearby, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-felipe",
+   "nombre": "San Felipe",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M01"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Philip the Apostle, bearded man holding a tall slender cross and a loaf of bread, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-bartolome",
+   "nombre": "San Bartolomé",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M01"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Bartholomew the Apostle, dark-bearded man in white mantle, holding a book and a small sheathed knife, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "santo-tomas-apostol",
+   "nombre": "Santo Tomás",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M01",
+    "M02"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Thomas the Apostle, young man with short beard, holding a carpenter square, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-mateo",
+   "nombre": "San Mateo",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M01"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Matthew the Apostle, bearded man writing in a book with a quill, a small angel at his side, an abandoned coin bag, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "santiago-menor",
+   "nombre": "Santiago el Menor",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M01"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint James the Less, bearded man with a book and a fuller's club, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-judas-tadeo",
+   "nombre": "San Judas Tadeo",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M01"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Jude Thaddeus, bearded man in green mantle, medallion with the face of Christ on his chest, small flame above his head, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-simon",
+   "nombre": "San Simón",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M01"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Simon the Apostle, bearded man with a book and a long saw, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-matias",
+   "nombre": "San Matías",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M03"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Matthias the Apostle, bearded man holding a book and an axe pointing down, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-pablo",
+   "nombre": "San Pablo",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M01",
+    "M03"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Paul the Apostle, man with high forehead and long dark pointed beard, green tunic and red mantle, holding a scroll and a sword pointing down, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-bernabe",
+   "nombre": "San Bernabé",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M01"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Barnabas, tall kind bearded man, ochre mantle over white tunic, holding a gospel scroll and an olive branch, welcoming gesture, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-marcos",
+   "nombre": "San Marcos",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M02"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Mark the Evangelist, man with short dark beard writing a gospel, a calm lion beside him, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-lucas",
+   "nombre": "San Lucas",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M02",
+    "M03"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Luke the Evangelist, man with short beard, book and paint brush, a calm ox beside him, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "santa-maria-magdalena",
+   "nombre": "Santa María Magdalena",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M02",
+    "M09"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Mary Magdalene, woman with long hair under a modest red mantle, holding an alabaster jar of ointment, face of grateful repentance, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "santa-marta",
+   "nombre": "Santa Marta",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M02"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Martha of Bethany, active woman with apron and head covering, keys at her belt, carrying bread, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-lazaro",
+   "nombre": "San Lázaro de Betania",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M02"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Lazarus of Bethany stepping out of a rock tomb, linen bands falling away, amazed and alive, bright light, not scary. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-dimas",
+   "nombre": "San Dimas",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M02",
+    "M09"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Dismas the good thief on a wooden cross, simple cloth garment, looking toward Christ with hope, no gore. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "santa-veronica",
+   "nombre": "La Verónica",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M16"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Veronica, compassionate woman in veil, holding open a white cloth with the imprint of the holy face of Christ. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "simon-cirineo",
+   "nombre": "Simón de Cirene",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M16"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Simon of Cyrene, sturdy countryman with rolled sleeves, helping to carry a heavy wooden cross. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-esteban",
+   "nombre": "San Esteban",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M17"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Stephen the first martyr, young beardless deacon in red dalmatic, holding a palm and three stones, face full of light, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "herodes",
+   "nombre": "Herodes",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M12"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. King Herod the Great, suspicious older king on a throne, rich robes and crown, no caricature. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "pilato",
+   "nombre": "Poncio Pilato",
+   "grupo": "biblia-nuevo",
+   "tipo": "figura",
+   "modulos": [
+    "M02"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Pontius Pilate, Roman governor in white toga with purple border, washing his hands in a basin, doubtful face. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-ignacio-antioquia",
+   "nombre": "San Ignacio de Antioquía",
+   "grupo": "primeros-siglos",
+   "tipo": "figura",
+   "modulos": [
+    "M01",
+    "M17"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Ignatius of Antioch, elderly bishop with white beard, simple ancient mantle, chains on his wrists, two calm lions lying near him, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-justino",
+   "nombre": "San Justino",
+   "grupo": "primeros-siglos",
+   "tipo": "figura",
+   "modulos": [
+    "M01"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Justin Martyr, bearded philosopher in a plain Greek pallium cloak, holding an open scroll, bright intelligent eyes, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-ireneo",
+   "nombre": "San Ireneo",
+   "grupo": "primeros-siglos",
+   "tipo": "figura",
+   "modulos": [
+    "M01"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Irenaeus of Lyon, wise bishop with grey beard, simple early Christian mantle, holding a large book and a small lamp, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-policarpo",
+   "nombre": "San Policarpo",
+   "grupo": "primeros-siglos",
+   "tipo": "figura",
+   "modulos": [
+    "M17"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Polycarp of Smyrna, very old bishop with long white beard, holding a martyr palm, small flame at his feet, peaceful, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-calixto",
+   "nombre": "San Calixto",
+   "grupo": "primeros-siglos",
+   "tipo": "figura",
+   "modulos": [
+    "M01"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Callixtus as deacon and keeper of the Roman catacombs, man of about forty with short beard, plain off-white tunic with two dark vertical stripes, holding an oil lamp and a ring of keys, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "santa-cecilia",
+   "nombre": "Santa Cecilia",
+   "grupo": "primeros-siglos",
+   "tipo": "figura",
+   "modulos": [
+    "M01",
+    "M16"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Cecilia, young Roman noblewoman, modest white and gold tunic with veil, holding a small ancient lyre, crown of roses and lilies, singing softly, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-tarsicio",
+   "nombre": "San Tarsicio",
+   "grupo": "primeros-siglos",
+   "tipo": "figura",
+   "modulos": [
+    "M08",
+    "M15"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Tarcisius, Roman boy of about twelve, white tunic, arms crossed protecting a small linen-wrapped pyx against his chest, brave and gentle, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-lorenzo",
+   "nombre": "San Lorenzo",
+   "grupo": "primeros-siglos",
+   "tipo": "figura",
+   "modulos": [
+    "M06",
+    "M17"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Lawrence, young deacon in red dalmatic, holding a book of gospels, small iron grill beside him, poor children around him, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "santas-perpetua-felicidad",
+   "nombre": "Santas Perpetua y Felicidad",
+   "grupo": "primeros-siglos",
+   "tipo": "figura",
+   "modulos": [
+    "M17"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saints Perpetua and Felicity, two young North African Roman women holding hands, modest tunics, martyr palms, serene courage, thin halos. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "santa-ines",
+   "nombre": "Santa Inés",
+   "grupo": "primeros-siglos",
+   "tipo": "figura",
+   "modulos": [
+    "M01",
+    "M15"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Agnes of Rome, girl of about thirteen, long modest white tunic and veil, holding a white lamb, martyr palm, pure confident smile, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "santa-lucia",
+   "nombre": "Santa Lucía",
+   "grupo": "primeros-siglos",
+   "tipo": "figura",
+   "modulos": [
+    "M15"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Lucy of Syracuse, young woman in white dress with red sash, holding a lit oil lamp and martyr palm, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "santa-elena",
+   "nombre": "Santa Elena",
+   "grupo": "primeros-siglos",
+   "tipo": "figura",
+   "modulos": [
+    "M02"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Helena, elderly Roman empress, imperial mantle and diadem, embracing the True Cross, humble expression, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "constantino",
+   "nombre": "Constantino",
+   "grupo": "primeros-siglos",
+   "tipo": "figura",
+   "modulos": [
+    "M02",
+    "M17"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Emperor Constantine, Roman emperor in armour and purple cloak, holding a standard with the Chi-Rho monogram. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-atanasio",
+   "nombre": "San Atanasio",
+   "grupo": "primeros-siglos",
+   "tipo": "figura",
+   "modulos": [
+    "M02"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Athanasius, small energetic Egyptian churchman with reddish beard, eastern vestments, holding a book of the Creed, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-nicolas",
+   "nombre": "San Nicolás",
+   "grupo": "primeros-siglos",
+   "tipo": "figura",
+   "modulos": [
+    "M12",
+    "M15"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Nicholas of Myra, elderly bishop with short white beard, red episcopal vestments, holding three golden bags, kind smile, thin halo, clearly a bishop. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-antonio-abad",
+   "nombre": "San Antonio Abad",
+   "grupo": "primeros-siglos",
+   "tipo": "figura",
+   "modulos": [
+    "M04"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Anthony the Abbot, very old desert hermit with long white beard, brown habit, tau-shaped staff with a small bell, little pig beside him, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-ambrosio",
+   "nombre": "San Ambrosio",
+   "grupo": "primeros-siglos",
+   "tipo": "figura",
+   "modulos": [
+    "M04"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Ambrose of Milan, bishop with short beard, mitre and white-gold vestments, book in hand, small beehive beside him, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "santa-monica",
+   "nombre": "Santa Mónica",
+   "grupo": "primeros-siglos",
+   "tipo": "figura",
+   "modulos": [
+    "M04",
+    "M06"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Monica, North African widow in dark veil and mantle, praying with quiet tears and hope, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-agustin",
+   "nombre": "San Agustín",
+   "grupo": "primeros-siglos",
+   "tipo": "figura",
+   "modulos": [
+    "M01",
+    "M09"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Augustine of Hippo, North African bishop with dark beard, black habit under episcopal cope, holding a book and a flaming heart, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-jeronimo",
+   "nombre": "San Jerónimo",
+   "grupo": "primeros-siglos",
+   "tipo": "figura",
+   "modulos": [
+    "M11",
+    "M13"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Jerome, thin old scholar with white beard, writing the Bible in a cave in Bethlehem, a tame lion at his feet, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-cirilo-alejandria",
+   "nombre": "San Cirilo de Alejandría",
+   "grupo": "edad-media",
+   "tipo": "figura",
+   "modulos": [
+    "M14"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Cyril of Alexandria, eastern bishop with dark beard, white vestments with black crosses, holding a scroll, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-patricio",
+   "nombre": "San Patricio",
+   "grupo": "edad-media",
+   "tipo": "figura",
+   "modulos": [
+    "M01"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Patrick, bishop with grey beard, green chasuble, crozier in hand, Irish hills behind him, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-benito",
+   "nombre": "San Benito",
+   "grupo": "edad-media",
+   "tipo": "figura",
+   "modulos": [
+    "M04",
+    "M17"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Benedict of Nursia, abbot with long white beard, black monastic habit, holding the book of his Rule, a raven with bread, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "santa-escolastica",
+   "nombre": "Santa Escolástica",
+   "grupo": "edad-media",
+   "tipo": "figura",
+   "modulos": [
+    "M04"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Scholastica, abbess in black habit and white wimple, a white dove above her, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-gregorio-magno",
+   "nombre": "San Gregorio Magno",
+   "grupo": "edad-media",
+   "tipo": "figura",
+   "modulos": [
+    "M03"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Gregory the Great, pope in ancient papal vestments, writing music and books, white dove near his ear, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-beda",
+   "nombre": "San Beda",
+   "grupo": "edad-media",
+   "tipo": "figura",
+   "modulos": [
+    "M17"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Bede the Venerable, old Benedictine monk writing a chronicle by candlelight, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-bernardo",
+   "nombre": "San Bernardo",
+   "grupo": "edad-media",
+   "tipo": "figura",
+   "modulos": [
+    "M04",
+    "M14"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Bernard of Clairvaux, slim abbot in white Cistercian habit, holding a book, looking lovingly toward heaven, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "santo-domingo",
+   "nombre": "Santo Domingo de Guzmán",
+   "grupo": "edad-media",
+   "tipo": "figura",
+   "modulos": [
+    "M05"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Dominic, white tunic and black cloak, holding a rosary and a lily, small star above his forehead, a black and white dog with a torch, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-francisco",
+   "nombre": "San Francisco de Asís",
+   "grupo": "edad-media",
+   "tipo": "figura",
+   "modulos": [
+    "M06",
+    "M12",
+    "M15"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Francis of Assisi, thin man with short beard, patched brown habit with three-knotted cord, small stigmata, birds and a wolf around him, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "santa-clara",
+   "nombre": "Santa Clara",
+   "grupo": "edad-media",
+   "tipo": "figura",
+   "modulos": [
+    "M08"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Clare of Assisi, nun in brown habit and black veil, holding a golden monstrance, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-antonio-padua",
+   "nombre": "San Antonio de Padua",
+   "grupo": "edad-media",
+   "tipo": "figura",
+   "modulos": [
+    "M14",
+    "M15"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Anthony of Padua, young beardless friar in brown habit, holding the Child Jesus on a book and a white lily, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "santo-tomas-aquino",
+   "nombre": "Santo Tomás de Aquino",
+   "grupo": "edad-media",
+   "tipo": "figura",
+   "modulos": [
+    "M06",
+    "M15"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Thomas Aquinas, large calm Dominican friar, white habit and black cloak, golden sun on his chest, holding a book and quill, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-alberto-magno",
+   "nombre": "San Alberto Magno",
+   "grupo": "edad-media",
+   "tipo": "figura",
+   "modulos": [
+    "M17"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Albert the Great, elderly Dominican friar studying plants, minerals and an astrolabe on a wooden table, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-luis-rey",
+   "nombre": "San Luis, rey de Francia",
+   "grupo": "edad-media",
+   "tipo": "figura",
+   "modulos": [
+    "M06"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Louis king of France, gentle king in blue mantle with golden lilies, carrying the relic of the crown of thorns on a cushion, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-simon-stock",
+   "nombre": "San Simón Stock",
+   "grupo": "edad-media",
+   "tipo": "figura",
+   "modulos": [
+    "M16"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Simon Stock, old Carmelite friar in brown habit and white cloak, kneeling to receive a brown scapular, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "beata-imelda",
+   "nombre": "Beata Imelda Lambertini",
+   "grupo": "edad-media",
+   "tipo": "figura",
+   "modulos": [
+    "M08"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Blessed Imelda Lambertini, eleven-year-old girl in white Dominican habit and veil, kneeling before a glowing Host, joyful adoration. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "santa-catalina-siena",
+   "nombre": "Santa Catalina de Siena",
+   "grupo": "edad-media",
+   "tipo": "figura",
+   "modulos": [
+    "M03"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Catherine of Siena, young Dominican tertiary in white habit and black mantle, holding a lily and a small ship symbolising the Church, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "santa-juana-arco",
+   "nombre": "Santa Juana de Arco",
+   "grupo": "edad-media",
+   "tipo": "figura",
+   "modulos": [
+    "M15"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Joan of Arc, brave young woman in plain armour, holding a white banner with golden lilies, looking to heaven, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-pio-v",
+   "nombre": "San Pío V",
+   "grupo": "edad-moderna",
+   "tipo": "figura",
+   "modulos": [
+    "M05"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Pius V, thin old pope with long white beard, white Dominican cassock and red mozzetta, praying the rosary, ships of Lepanto in the distance, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-ignacio-loyola",
+   "nombre": "San Ignacio de Loyola",
+   "grupo": "edad-moderna",
+   "tipo": "figura",
+   "modulos": [
+    "M11"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Ignatius of Loyola, balding man with short beard, black cassock, holding a book with the IHS monogram, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-francisco-javier",
+   "nombre": "San Francisco Javier",
+   "grupo": "edad-moderna",
+   "tipo": "figura",
+   "modulos": [
+    "M03",
+    "M17"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Francis Xavier, energetic missionary with dark beard, black cassock, white surplice and stole, holding a crucifix, Asian harbour behind him, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "santa-teresa",
+   "nombre": "Santa Teresa de Jesús",
+   "grupo": "edad-moderna",
+   "tipo": "figura",
+   "modulos": [
+    "M04"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Teresa of Avila, Carmelite nun in brown habit, white cloak and black veil, quill and book in hand, white dove near her, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-luis-gonzaga",
+   "nombre": "San Luis Gonzaga",
+   "grupo": "edad-moderna",
+   "tipo": "figura",
+   "modulos": [
+    "M06",
+    "M15"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Aloysius Gonzaga, slim young Jesuit in black cassock and white surplice, holding a crucifix and lily, a princely crown set aside, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-luis-beltran",
+   "nombre": "San Luis Beltrán",
+   "grupo": "edad-moderna",
+   "tipo": "figura",
+   "modulos": [
+    "M15",
+    "M17"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Louis Bertrand, thin Dominican missionary with short dark hair, white habit and black cloak, holding a crucifix, tropical river of New Granada behind him, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-camilo",
+   "nombre": "San Camilo de Lelis",
+   "grupo": "edad-moderna",
+   "tipo": "figura",
+   "modulos": [
+    "M10"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Camillus de Lellis, tall strong priest in black cassock with a large red cross on the chest, caring for a sick man in a hospital bed, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "santa-rosa-lima",
+   "nombre": "Santa Rosa de Lima",
+   "grupo": "edad-moderna",
+   "tipo": "figura",
+   "modulos": [
+    "M15"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Rose of Lima, young Peruvian woman in white Dominican habit and black mantle, crown of roses, holding roses with the Child Jesus, thin halos. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-martin-porres",
+   "nombre": "San Martín de Porres",
+   "grupo": "edad-moderna",
+   "tipo": "figura",
+   "modulos": [
+    "M15"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Martin de Porres, Afro-Peruvian Dominican lay brother, white habit and black cape, holding a broom, a dog, a cat and a mouse eating together, warm smile, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-pedro-claver",
+   "nombre": "San Pedro Claver",
+   "grupo": "edad-moderna",
+   "tipo": "figura",
+   "modulos": [
+    "M07",
+    "M15"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Peter Claver, Jesuit priest in worn black cassock, tenderly giving water to an enslaved African man portrayed with full dignity, Cartagena harbour behind them, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-vicente-paul",
+   "nombre": "San Vicente de Paúl",
+   "grupo": "edad-moderna",
+   "tipo": "figura",
+   "modulos": [
+    "M11"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Vincent de Paul, elderly priest with short white beard, black cassock and skullcap, carrying an abandoned baby, poor children around him, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "santa-margarita-maria",
+   "nombre": "Santa Margarita María de Alacoque",
+   "grupo": "edad-moderna",
+   "tipo": "figura",
+   "modulos": [
+    "M16"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Margaret Mary Alacoque, Visitation nun in black habit with silver cross, kneeling before the light of the Sacred Heart, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-luis-montfort",
+   "nombre": "San Luis María Grignion de Montfort",
+   "grupo": "edad-moderna",
+   "tipo": "figura",
+   "modulos": [
+    "M05",
+    "M14"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Louis de Montfort, travelling priest in black cassock with a large rosary at his belt, holding a small statue of Mary, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "gaspar-astete",
+   "nombre": "P. Gaspar Astete",
+   "grupo": "edad-moderna",
+   "tipo": "figura",
+   "modulos": [
+    "M01"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Father Gaspar Astete, Spanish Jesuit of the sixteenth century, black cassock, writing a small catechism at a wooden desk. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "jeronimo-ripalda",
+   "nombre": "P. Jerónimo de Ripalda",
+   "grupo": "edad-moderna",
+   "tipo": "figura",
+   "modulos": [
+    "M01"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Father Jeronimo de Ripalda, Spanish Jesuit, black cassock, teaching children in a plaza with a little catechism. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "santa-catalina-laboure",
+   "nombre": "Santa Catalina Labouré",
+   "grupo": "edad-contemporanea",
+   "tipo": "figura",
+   "modulos": [
+    "M14",
+    "M16"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Catherine Laboure, Daughter of Charity in blue-grey habit and large white cornette, holding the Miraculous Medal, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "santo-cura-ars",
+   "nombre": "San Juan María Vianney",
+   "grupo": "edad-contemporanea",
+   "tipo": "figura",
+   "modulos": [
+    "M09"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint John Vianney the Cure of Ars, very thin old priest with long white hair, black cassock, white surplice and purple stole, sitting by a wooden confessional, tender welcoming look, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-juan-bosco",
+   "nombre": "San Juan Bosco",
+   "grupo": "edad-contemporanea",
+   "tipo": "figura",
+   "modulos": [
+    "Todos"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint John Bosco, cheerful Italian priest in his forties, dark wavy hair, clean-shaven, warm smiling eyes, black cassock with buttons and white collar, hand extended in welcome, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "santo-domingo-savio",
+   "nombre": "Santo Domingo Savio",
+   "grupo": "edad-contemporanea",
+   "tipo": "figura",
+   "modulos": [
+    "Todos"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Dominic Savio, slim schoolboy of about twelve in simple nineteenth-century jacket, waistcoat and trousers, neat brown hair, bright peaceful smile, small crucifix in hand, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "grigio",
+   "nombre": "Grigio, el perro de Don Bosco",
+   "grupo": "edad-contemporanea",
+   "tipo": "figura",
+   "modulos": [
+    "Todos"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Grigio, large noble grey wolf-like dog, thick fur, gentle friendly eyes, sitting calmly, tail wagging, no halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "mama-margarita",
+   "nombre": "Mamá Margarita",
+   "grupo": "edad-contemporanea",
+   "tipo": "figura",
+   "modulos": [
+    "M06",
+    "M11"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Mama Margaret Occhiena, mother of Don Bosco, elderly peasant woman with headscarf and apron, sewing beside a hearth, kind and firm. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "pio-ix",
+   "nombre": "Papa Pío IX",
+   "grupo": "edad-contemporanea",
+   "tipo": "figura",
+   "modulos": [
+    "M14"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Pope Pius IX, elderly pope in white cassock and red mozzetta, reading a proclamation in Saint Peter's in 1854. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "santa-bernardita",
+   "nombre": "Santa Bernardita",
+   "grupo": "edad-contemporanea",
+   "tipo": "figura",
+   "modulos": [
+    "M05",
+    "M14"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Bernadette Soubirous, fourteen-year-old French peasant girl, white headscarf and wool shawl, kneeling with a rosary at the grotto of Lourdes, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "gregor-mendel",
+   "nombre": "Gregor Mendel",
+   "grupo": "edad-contemporanea",
+   "tipo": "figura",
+   "modulos": [
+    "M17"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Gregor Mendel, Augustinian friar with round glasses and black habit, observing pea plants in a monastery garden. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "leon-xiii",
+   "nombre": "Papa León XIII",
+   "grupo": "edad-contemporanea",
+   "tipo": "figura",
+   "modulos": [
+    "M05"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Pope Leo XIII, very thin elderly pope in white cassock, fine smile, holding a rosary. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "santa-teresita",
+   "nombre": "Santa Teresa del Niño Jesús",
+   "grupo": "edad-contemporanea",
+   "tipo": "figura",
+   "modulos": [
+    "M15",
+    "M16"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Therese of Lisieux, young Carmelite nun in brown habit, cream cloak and black veil, holding a crucifix covered with roses, gentle smile, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "san-pio-x",
+   "nombre": "San Pío X",
+   "grupo": "edad-contemporanea",
+   "tipo": "figura",
+   "modulos": [
+    "M08"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Pius X, kind white-haired pope in white cassock and red stole, giving first Holy Communion to kneeling children dressed in white, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "santa-gema",
+   "nombre": "Santa Gema Galgani",
+   "grupo": "edad-contemporanea",
+   "tipo": "figura",
+   "modulos": [
+    "M01",
+    "M15"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Gemma Galgani, young Italian woman in plain black dress and cape, hands joined, eyes raised to heaven, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "santa-maria-goretti",
+   "nombre": "Santa María Goretti",
+   "grupo": "edad-contemporanea",
+   "tipo": "figura",
+   "modulos": [
+    "M15"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. Saint Maria Goretti, eleven-year-old Italian peasant girl, simple long dress and headscarf, holding white lilies, forgiving peaceful smile, thin halo. appealing stylised proportions about five heads tall, expressive natural eyes, clear hands with five fingers, full body, three-quarter view, plain light neutral background. no text, no watermark, no logo."
+  },
+  {
+   "clave": "escena-m01-l01",
+   "nombre": "M01-L01. Una casa cristiana en Antioquía",
+   "grupo": "escenas",
+   "tipo": "escena",
+   "modulos": [
+    "M01"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. courtyard house in first-century Antioch at night, whitewashed walls, oil lamps, clay jars, early Christians greeting each other, sharing bread, a woman giving water to a sick man, a family praying, Saint Barnabas welcoming everyone. wide 16:9 horizontal composition, few figures, clear separate elements, key action inside the central area, empty band at the bottom. no text, no watermark, no logo."
+  },
+  {
+   "clave": "escena-m01-l02",
+   "nombre": "M01-L02. Los Apóstoles anuncian la fe",
+   "grupo": "escenas",
+   "tipo": "escena",
+   "modulos": [
+    "M01"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. painted fresco coming to life in a Roman catacomb: the risen Christ sending the Apostles, a sailing boat, a Roman city, a small village, a road with travellers, an open parchment at the end. wide 16:9 horizontal composition, few figures, clear separate elements, key action inside the central area, empty band at the bottom. no text, no watermark, no logo."
+  },
+  {
+   "clave": "escena-m01-l03",
+   "nombre": "M01-L03. La creación",
+   "grupo": "escenas",
+   "tipo": "escena",
+   "modulos": [
+    "M01"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. painted fresco coming to life in a Roman catacomb: light, sky and sea parting, flowers and trees, sun moon and stars, leaping fish and birds, deer lion and sheep, Adam and Eve in the distance fully covered by foliage, no figure of God the Father. wide 16:9 horizontal composition, few figures, clear separate elements, key action inside the central area, empty band at the bottom. no text, no watermark, no logo."
+  },
+  {
+   "clave": "escena-m01-l04",
+   "nombre": "M01-L04. El Bautismo de Jesús",
+   "grupo": "escenas",
+   "tipo": "escena",
+   "modulos": [
+    "M01"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. painted fresco coming to life in a Roman catacomb: river Jordan, Saint John the Baptist pouring water on Jesus dressed in a long white tunic, a white dove descending in light, rays of light from an open sky, no figure of God the Father. wide 16:9 horizontal composition, few figures, clear separate elements, key action inside the central area, empty band at the bottom. no text, no watermark, no logo."
+  },
+  {
+   "clave": "escena-m01-l05",
+   "nombre": "M01-L05. Tobías y San Rafael",
+   "grupo": "escenas",
+   "tipo": "escena",
+   "modulos": [
+    "M01"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. painted fresco coming to life in a Roman catacomb: young Tobias walking with a mysterious traveller and a small dog, blind old father blessing them, a huge fish leaping in the river, a house with a lamp where two spouses pray. wide 16:9 horizontal composition, few figures, clear separate elements, key action inside the central area, empty band at the bottom. no text, no watermark, no logo."
+  },
+  {
+   "clave": "escena-m01-l06",
+   "nombre": "M01-L06. El paraíso y la promesa",
+   "grupo": "escenas",
+   "tipo": "escena",
+   "modulos": [
+    "M01"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. painted fresco coming to life in a Roman catacomb: lush garden, one luminous tree, a small serpent on the trunk, Adam and Eve hiding behind bushes covered up to the shoulders, soft light searching through the trees, a bright star above a long road. wide 16:9 horizontal composition, few figures, clear separate elements, key action inside the central area, empty band at the bottom. no text, no watermark, no logo."
+  },
+  {
+   "clave": "escena-mapa",
+   "nombre": "Mapa del viaje",
+   "grupo": "escenas",
+   "tipo": "escena",
+   "modulos": [
+    "M01"
+   ],
+   "instruccion": "High-quality 3D rendered illustration for a Catholic children's storybook, finely sculpted forms with subtle hand-painted polychrome wood carving texture, rich natural fabrics, warm golden light, reverent and joyful mood, historically accurate clothing, clean silhouette. illustrated relief map seen from above at an angle: a winding pilgrim road linking an ancient house in Antioch, Roman catacombs, a basilica with mosaics, a Romanesque monastery, a rose garden, a Gothic cathedral, colonial Cartagena, a French village church and Saint Peter's in Rome, soft mist at the edges. wide 16:9 horizontal composition, few figures, clear separate elements, key action inside the central area, empty band at the bottom. no text, no watermark, no logo."
+  }
+ ]
+}
