@@ -10,4 +10,7 @@ Juego católico para Android que educa a los niños en la fe con una catequesis 
 - [CLAUDE.md](CLAUDE.md): instrucciones para trabajar con Claude Code.
 - `muestras/escena-viva.html`: muestra interactiva. Se descarga y se abre en un navegador.
 
-La licencia de los guiones y del arte está por definir (P07 en las decisiones).
+## Licencias
+
+- **Código:** [MIT](LICENSE).
+- **Documentación, fichas, guiones, muestras y arte:** [CC BY-NC-SA 4.0](LICENSE-CONTENIDO.md). Se pueden copiar y adaptar citando el proyecto, sin fines comerciales y con la misma licencia.

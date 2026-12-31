@@ -59,10 +59,15 @@ La dirección propuso seis etapas: doctrina, pedagogía, estructura del juego, p
 ## Etapa 4. Personajes, guion y multimedia
 
 - **Consulta:** si conviene ayudarse de cursos de catecismo en YouTube para los textos y conversaciones.
-- **Propuesta:** usarlos solo para estudiar el tono y la forma de explicar (D36). La doctrina sale de las fuentes aprobadas y no se copian guiones. Los canales están `PENDIENTE`.
+- **Respuesta:** sí, para el tono, las comparaciones y la forma de explicar. La doctrina sale de las fuentes aprobadas y no se copian guiones (D36).
+- **Pedido:** la dirección envió cinco listas de video y pidió transcribirlas con Python, en lugar de analizarlas con inteligencia artificial, para gastar menos. También sugirió generar así la voz de la aplicación (D38, D39).
+- **Licencia:** la dirección eligió CC BY-NC-SA 4.0 para el contenido; el código sigue con MIT (D37).
+- **Corrección de la etapa 3:** en la escena de Tobías, el ángel aparecía después de la despedida. En el libro lo encuentra antes de partir; se corrigió el orden.
+- **Hallazgo:** en el arte cristiano más antiguo casi no hay cruces sencillas y Jesús suele aparecer joven y sin barba. Se tuvo en cuenta en `docs/04-arte/guia-visual.md`.
+- **Primera versión de los guiones:** se escribió antes de tener las transcripciones. Se ajustará el tono con ellas.
 
 ## Riesgos abiertos
 
 - No hay revisor doctrinal (P01). Se puede redactar, pero no publicar.
 - La diócesis puede pedir cambios por la exclusión de fuentes posteriores al Vaticano II (P02). Conviene consultarla antes de invertir en arte y código.
-- La licencia MIT permite que cualquiera reutilice lo que está en el repositorio, incluidos los textos (P07).
+- La voz generada debe sonar natural en español latino. No se ha probado todavía (P09).

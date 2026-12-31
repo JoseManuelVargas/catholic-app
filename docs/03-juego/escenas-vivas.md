@@ -59,7 +59,7 @@ Una revisión de [43 estudios con 2.147 niños](https://pmc.ncbi.nlm.nih.gov/art
 | M01-L02 | Fresco de los Apóstoles | Jesús los envía; barco; ciudad; pueblo; camino; todos anuncian la misma fe; el Credo reunido |
 | M01-L03 | Fresco de la creación | Luz; cielo y mar; plantas; sol, luna y estrellas; peces y aves; animales; hombre y mujer |
 | M01-L04 | Fresco del Jordán | Río; Juan; Jesús se acerca; agua; paloma; la voz, como ondas de luz; Gloria al Padre |
-| M01-L05 | Fresco de Tobías | Despedida del padre; camino; San Rafael; el pez; noche tranquila; la casa; el ángel se da a conocer |
+| M01-L05 | Fresco de Tobías | Encuentro con un joven; bendición del padre; el río; el pez; oración con Sara; regreso y curación; el joven es San Rafael |
 | M01-L06 | Fresco del paraíso | Jardín; árbol; serpiente; fruto; se esconden; Dios los busca; la promesa y una estrella |
 
 En L06, el toque del fruto muestra lo que hicieron Adán y Eva; el niño no lo toma por ellos. Aparecen cubiertos por la vegetación o con túnicas.

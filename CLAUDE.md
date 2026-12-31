@@ -23,6 +23,9 @@ El índice completo es `docs/README.md`. Leer solo lo que pide la tarea:
 | Lección o actividad | `docs/02-pedagogia/estructura-leccion.md`, `docs/02-pedagogia/reglas.md`, `docs/02-pedagogia/matriz-aprendizaje.md` |
 | Pantalla, escena o mecánica | `docs/03-juego/concepto.md`, `escenas-vivas.md`, `epocas.md`, `recorrido.md`, `mecanicas.md` y `pantallas.md`, en la misma carpeta |
 | Patrón de una lección completa | `docs/03-juego/leccion-modelo.md` |
+| Dibujar o describir imágenes | `docs/04-arte/guia-visual.md`, `personajes.md` y `recursos.md`, en la misma carpeta |
+| Textos y voces de una lección | `docs/04-arte/guiones/README.md`, el guion de la lección, `docs/04-arte/voces.md` y `docs/04-arte/referencias-tono.md` |
+| Lectura, contraste, sonido y movimiento | `docs/04-arte/accesibilidad.md` |
 
 Las reglas de `.claude/rules/` se cargan solas al abrir los archivos a los que se refieren.
 
@@ -34,6 +37,7 @@ Las reglas de `.claude/rules/` se cargan solas al abrir los archivos a los que s
 - No añadir anuncios, compras, cuentas, chat ni recogida de datos.
 - No premiar, medir ni registrar la oración, los sacramentos o las respuestas de conciencia.
 - El repositorio es público: no subir datos personales ni textos, imágenes o música sin permiso registrado.
+- Licencias: el código es MIT; documentos, guiones, muestras y arte son CC BY-NC-SA 4.0. No mezclar recursos con licencia incompatible.
 - Usar los identificadores del glosario: `N1`, `M01`, `M01-L03`, `M01-L03-A02`, `M01-L03-O1`, `S05`, `D12`.
 
 ## Cambios de rumbo

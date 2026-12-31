@@ -47,3 +47,15 @@ Las rutas dentro de los documentos parten de la raíz del repositorio.
 | [mecanicas.md](03-juego/mecanicas.md) | Las nueve actividades y su uso en M01 |
 | [pantallas.md](03-juego/pantallas.md) | Pantallas, navegación y zona de padres |
 | [leccion-modelo.md](03-juego/leccion-modelo.md) | M01-L01 de principio a fin |
+
+## Etapa 4. Personajes, guion y multimedia
+
+| Documento | Para qué |
+| --- | --- |
+| [guia-visual.md](04-arte/guia-visual.md) | Estilo, colores, letra y criterios para lo sagrado |
+| [personajes.md](04-arte/personajes.md) | Guía, testigos, niños de hoy y avatares |
+| [guiones/](04-arte/guiones/README.md) | Textos y voces de las seis lecciones de M01 |
+| [referencias-tono.md](04-arte/referencias-tono.md) | Cursos en video que ayudan con el tono, y cómo se usan |
+| [voces.md](04-arte/voces.md) | Cómo se genera la voz y con qué licencia |
+| [recursos.md](04-arte/recursos.md) | Imágenes, música y sonidos, con registro de derechos |
+| [accesibilidad.md](04-arte/accesibilidad.md) | Lectura, contraste, sonido y movimiento |

@@ -6,7 +6,7 @@ depende_de: [docs/01-doctrina/fichas/M01-L01.md, docs/03-juego/escenas-vivas.md,
 ---
 # Lección modelo: M01-L01, Soy cristiano
 
-Sirve de patrón para las demás y es la que se prueba con niños en la etapa 5. Los textos son un primer guion: se pulen en la etapa 4 y el revisor debe aprobarlos.
+Sirve de patrón para las demás y es la que se prueba con niños en la etapa 5. Los textos definitivos, con el nombre del guía y las claves de voz, están en `docs/04-arte/guiones/M01-L01.md`. Si difieren, manda el guion.
 
 ## 1. `repaso`: bienvenida
 

@@ -45,7 +45,14 @@ Estados: **confirmada** (la aprobó la dirección del proyecto), **propuesta** (
 | D33 | Escenas vivas: cada toque hace avanzar el relato | Confirmada, 2026-12-31 | Los toques ajenos al relato distraen |
 | D34 | El arte y la interacción de la muestra son un punto de partida; se mejoran durante el desarrollo | Confirmada, 2026-12-31 | La dirección aprobó la idea, no el acabado |
 | D35 | El proceso y las decisiones se documentan en el repositorio, pensados para Claude Code | Confirmada, 2026-12-31 | Pedido de la dirección del proyecto |
-| D36 | Los videos de catequesis sirven solo para estudiar el tono y la forma de explicar; no son fuente doctrinal ni se copian sus textos | Propuesta | Coherencia con D14 y D15, y derechos de autor |
+| D36 | Los cursos de catecismo en video elegidos por la dirección sirven para estudiar el tono y la forma de explicar. No son fuente doctrinal ni se copian sus textos | Uso como ayuda: confirmada, 2026-12-31. Límites: propuesta | Coherencia con D14 y D15, y derechos de autor. Ver `docs/04-arte/referencias-tono.md` |
+| D37 | Guiones, fichas y arte con licencia CC BY-NC-SA 4.0; el código, con MIT | Confirmada, 2026-12-31 | Parroquias y catequistas pueden copiar y adaptar, sin vender |
+| D38 | Los videos se transcriben con herramientas de Python y no se suben las transcripciones | Método: confirmada, 2026-12-31. No subirlas: propuesta | Gasta menos y respeta que son obra de terceros |
+| D39 | La voz de la aplicación se genera con una herramienta de Python de licencia abierta | Propuesta, a partir de una idea de la dirección del proyecto | Permite corregir una frase sin volver a un estudio. Ver `docs/04-arte/voces.md` |
+| D40 | Las oraciones las graba una persona; el resto puede ser voz generada | Propuesta | Una oración pide naturalidad y respeto |
+| D41 | Guía: Fermín, un peregrino mayor con farol, y su perro Migas | Propuesta | Atraviesa todas las épocas; el humor queda lejos de lo sagrado |
+| D42 | Jesús se dibuja con sus rasgos tradicionales, aunque la escena imite un fresco antiguo | Propuesta | Un niño debe reconocerlo; el arte más antiguo lo mostraba joven y sin barba |
+| D43 | Letra Andika en todo el juego | Propuesta; se comprueba en la etapa 5 | Hecha para quien empieza a leer y con licencia abierta |
 
 ## Pendientes
 
@@ -57,4 +64,7 @@ Estados: **confirmada** (la aprobó la dirección del proyecto), **propuesta** (
 | P04 | Cotejar citas y fórmulas en las fuentes de nivel 1 | Claude, y el revisor | Antes de escribir guiones, etapa 4 |
 | P05 | Comprobar que el nombre está libre en Google Play y como marca | Dirección, con ayuda de Claude | Antes de la etapa 8 |
 | P06 | Tecnología | Claude propone, la dirección aprueba | Etapa 6 |
-| P07 | Licencia de guiones y arte, porque el repositorio público usa MIT | Dirección | Antes de subir contenido |
+| P07 | Resuelto en D37 | | |
+| P08 | Quién hace el arte final: ilustrador, inteligencia artificial con retoque, o ambos | Dirección, con propuesta de Claude | Antes de la etapa 7 |
+| P09 | Elegir la voz después de oír muestras | Dirección | Etapa 5 |
+| P10 | Nombre de los canales de las cinco listas de video | Claude, al transcribir | Etapa 4 |
