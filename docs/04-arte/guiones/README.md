@@ -47,5 +47,5 @@ Un archivo por lección, con todo lo que se oye y se lee. Los guiones son borrad
 - [ ] El revisor aprobó el guion.
 - [ ] Las fórmulas `V` se cotejaron palabra por palabra con su fuente. Las de Astete llevan hoy una adaptación de ortografía y de alguna palabra.
 - [ ] Se aprobaron las oraciones de M01-L03 y M01-L06, redactadas para el juego.
-- [ ] Se ajustó el tono con `docs/04-arte/referencias-tono.md`.
+- [x] Se ajustó el tono con `docs/04-arte/referencias-tono.md`.
 - [ ] Un niño de 7 años entendió cada frase en la prueba de la etapa 5.

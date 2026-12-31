@@ -70,7 +70,7 @@ La dirección propuso seis etapas: doctrina, pedagogía, estructura del juego, p
 - **Problema resuelto:** si los santos hablan, se corre el riesgo de atribuirles lo que no dijeron. Se separó «adaptación» de «cita» (D48).
 - **Hallazgo:** las condiciones de Gemini prohíben usarlo en aplicaciones dirigidas a menores de 18 años, así que no se propone para el arte final (D49).
 - **Transcripción terminada:** 131 videos, en el computador de la dirección, con `herramientas/transcribir.py`. Los textos no están en el repositorio.
-- **Primera versión de los guiones:** se escribió antes de tener las transcripciones. Se ajustará el tono con ellas.
+- **Ajuste de tono:** con fragmentos de los dos cursos de Comunión se cambiaron cinco puntos de los guiones de M01. El detalle, y lo que se decidió no tomar, está en `docs/04-arte/referencias-tono.md`.
 
 ## Riesgos abiertos
 

@@ -63,4 +63,20 @@ python herramientas/transcribir.py --whisper
 
 ## Lo aprendido
 
-`PENDIENTE`.
+Se buscaron los temas de M01 en las dos listas de Comunión y se leyeron fragmentos de seis lecciones: ángeles, creación, misterios principales, Trinidad, pecado original y la Iglesia. No es un estudio del curso completo.
+
+| Qué hacen bien | Dónde | Cómo se usó |
+| --- | --- | --- |
+| Parten de la objeción de un niño y luego la responden | Curso 1, lecciones 4 y 5 | M01-L03 empieza con una pregunta: si la abuela hace pan, ¿también crea? |
+| Fijan la diferencia entre fabricar y crear con cosas de la casa | Curso 1, lecciones 4 y 5 | Ya estaba en M01-L03; se reforzó con una prueba que no sale |
+| Hacen notar que se dice «en el nombre», en singular | Curso 2, lección 4 | Primera pista de la actividad sobre la Trinidad, en M01-L04 |
+| Muestran la postura de la mano y los errores frecuentes al santiguarse | Curso 2, lección 4 | Instrucción de M01-L01 |
+| Cuentan el primer pecado como una amistad que se rompe | Curso 1, lecciones 4 y 5 | Relato de M01-L06 |
+| Repiten la idea con preguntas de respuesta corta | Varias | Confirma el momento `memoria` y las comprobaciones |
+
+### Lo que no se toma
+
+- Comparar la Trinidad con un trébol, una familia o fósforos. Son explicaciones conocidas, pero pueden hacer pensar en partes de Dios o en tres dioses; la ficha de M01-L04 pide evitarlo.
+- Imágenes que asustan para hablar del poder de los ángeles y demonios.
+- Diálogos ampliados de Dios, porque aquí solo se narra lo que dice la Escritura.
+- Explicaciones largas. Una clase admite varios minutos seguidos; el juego, una frase por toque.

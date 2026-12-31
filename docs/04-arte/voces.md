@@ -12,11 +12,11 @@ Propuesta: generar la voz una sola vez en un computador, con una herramienta de 
 
 | Voz | Quién | Frases | Palabras |
 | --- | --- | --- | --- |
-| `N` | Narrador | 48 | 344 |
-| `G` | San Juan Bosco | 237 | 1.617 |
+| `N` | Narrador | 48 | 347 |
+| `G` | San Juan Bosco | 238 | 1.636 |
 | `T` | Seis santos anfitriones | 12 | 101 |
 | `V` | Fórmulas y oraciones | 30 | 244 |
-| **Total** | | **327** | **2.306** |
+| **Total** | | **328** | **2.328** |
 
 A unas 120 palabras por minuto son cerca de 19 minutos de audio. No incluye las opciones de respuesta.
 
